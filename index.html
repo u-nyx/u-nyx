@@ -1,0 +1,974 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>U-NYX</title>
+  
+  <style id="tailwind-compiled">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:IBM Plex Mono,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}[multiple],[type=date],[type=datetime-local],[type=email],[type=month],[type=number],[type=password],[type=search],[type=tel],[type=text],[type=time],[type=url],[type=week],input:where(:not([type])),select,textarea{-webkit-appearance:none;-moz-appearance:none;appearance:none;background-color:#fff;border-color:#6b7280;border-width:1px;border-radius:0;padding:.5rem .75rem;font-size:1rem;line-height:1.5rem;--tw-shadow:0 0 #0000}[multiple]:focus,[type=date]:focus,[type=datetime-local]:focus,[type=email]:focus,[type=month]:focus,[type=number]:focus,[type=password]:focus,[type=search]:focus,[type=tel]:focus,[type=text]:focus,[type=time]:focus,[type=url]:focus,[type=week]:focus,input:where(:not([type])):focus,select:focus,textarea:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow);border-color:#2563eb}input::-moz-placeholder,textarea::-moz-placeholder{color:#6b7280;opacity:1}input::placeholder,textarea::placeholder{color:#6b7280;opacity:1}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-date-and-time-value{min-height:1.5em;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit,::-webkit-datetime-edit-day-field,::-webkit-datetime-edit-hour-field,::-webkit-datetime-edit-meridiem-field,::-webkit-datetime-edit-millisecond-field,::-webkit-datetime-edit-minute-field,::-webkit-datetime-edit-month-field,::-webkit-datetime-edit-second-field,::-webkit-datetime-edit-year-field{padding-top:0;padding-bottom:0}select{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3E%3C/svg%3E");background-position:right .5rem center;background-repeat:no-repeat;background-size:1.5em 1.5em;padding-right:2.5rem;-webkit-print-color-adjust:exact;print-color-adjust:exact}[multiple],[size]:where(select:not([size="1"])){background-image:none;background-position:0 0;background-repeat:unset;background-size:initial;padding-right:.75rem;-webkit-print-color-adjust:unset;print-color-adjust:unset}[type=checkbox],[type=radio]{-webkit-appearance:none;-moz-appearance:none;appearance:none;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;display:inline-block;vertical-align:middle;background-origin:border-box;-webkit-user-select:none;-moz-user-select:none;user-select:none;flex-shrink:0;height:1rem;width:1rem;color:#2563eb;background-color:#fff;border-color:#6b7280;border-width:1px;--tw-shadow:0 0 #0000}[type=checkbox]{border-radius:0}[type=radio]{border-radius:100%}[type=checkbox]:focus,[type=radio]:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:2px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow)}[type=checkbox]:checked,[type=radio]:checked{border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:50%;background-repeat:no-repeat}[type=checkbox]:checked{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23fff' viewBox='0 0 16 16'%3E%3Cpath d='M12.207 4.793a1 1 0 0 1 0 1.414l-5 5a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L6.5 9.086l4.293-4.293a1 1 0 0 1 1.414 0'/%3E%3C/svg%3E")}@media (forced-colors:active) {[type=checkbox]:checked{-webkit-appearance:auto;-moz-appearance:auto;appearance:auto}}[type=radio]:checked{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23fff' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='3'/%3E%3C/svg%3E")}@media (forced-colors:active) {[type=radio]:checked{-webkit-appearance:auto;-moz-appearance:auto;appearance:auto}}[type=checkbox]:checked:focus,[type=checkbox]:checked:hover,[type=radio]:checked:focus,[type=radio]:checked:hover{border-color:transparent;background-color:currentColor}[type=checkbox]:indeterminate{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3E%3Cpath stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 8h8'/%3E%3C/svg%3E");border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:50%;background-repeat:no-repeat}@media (forced-colors:active) {[type=checkbox]:indeterminate{-webkit-appearance:auto;-moz-appearance:auto;appearance:auto}}[type=checkbox]:indeterminate:focus,[type=checkbox]:indeterminate:hover{border-color:transparent;background-color:currentColor}[type=file]{background:unset;border-color:inherit;border-width:0;border-radius:0;padding:0;font-size:unset;line-height:inherit}[type=file]:focus{outline:1px solid ButtonText;outline:1px auto -webkit-focus-ring-color}.pointer-events-none{pointer-events:none}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.bottom-0{bottom:0}.bottom-1{bottom:.25rem}.left-3{left:.75rem}.left-3\.5{left:.875rem}.right-0{right:0}.right-1{right:.25rem}.right-3{right:.75rem}.top-0{top:0}.top-1{top:.25rem}.top-1\/2{top:50%}.top-3{top:.75rem}.z-0{z-index:0}.z-10{z-index:10}.z-20{z-index:20}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.-mt-\[48px\]{margin-top:-48px}.mt-1{margin-top:.25rem}.mt-5{margin-top:1.25rem}.mt-\[1px\]{margin-top:1px}.mt-md{margin-top:16px}.mt-sm{margin-top:8px}.mt-xs{margin-top:4px}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-0{height:0}.h-0\.5{height:.125rem}.h-11{height:2.75rem}.h-2{height:.5rem}.h-4{height:1rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-\[120px\]{height:120px}.h-\[22px\]{height:22px}.h-\[40px\]{height:40px}.h-\[44px\]{height:44px}.h-\[56px\]{height:56px}.h-\[88px\]{height:88px}.h-\[96px\]{height:96px}.h-full{height:100%}.h-px{height:1px}.min-h-\[884px\]{min-height:884px}.min-h-screen{min-height:100vh}.w-12{width:3rem}.w-2{width:.5rem}.w-4{width:1rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-\[22px\]{width:22px}.w-\[88px\]{width:88px}.w-\[96px\]{width:96px}.w-full{width:100%}.min-w-0{min-width:0}.max-w-\[1056px\]{max-width:1056px}.max-w-\[21rem\]{max-width:21rem}.max-w-\[34rem\]{max-width:34rem}.max-w-\[44rem\]{max-width:44rem}.max-w-\[640px\]{max-width:640px}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-y-0{--tw-translate-y:-0px}.-translate-y-0,.-translate-y-1{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1{--tw-translate-y:-0.25rem}.-translate-y-1\/2{--tw-translate-y:-50%}.-translate-y-1\/2,.translate-x-0{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-x-0{--tw-translate-x:0px}.scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1}.scale-110,.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-5{gap:1.25rem}.gap-lg{gap:24px}.gap-md{gap:16px}.gap-sm{gap:8px}.gap-xl{gap:32px}.gap-xs{gap:4px}.gap-x-md{-moz-column-gap:16px;column-gap:16px}.gap-y-md{row-gap:16px}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-lg>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(24px*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(24px*var(--tw-space-y-reverse))}.space-y-md>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(16px*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(16px*var(--tw-space-y-reverse))}.space-y-xs>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(4px*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(4px*var(--tw-space-y-reverse))}.divide-x>:not([hidden])~:not([hidden]){--tw-divide-x-reverse:0;border-right-width:calc(1px*var(--tw-divide-x-reverse));border-left-width:calc(1px*(1 - var(--tw-divide-x-reverse)))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-hairline>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(226 232 240/var(--tw-divide-opacity,1))}.self-center{align-self:center}.overflow-hidden{overflow:hidden}.overflow-x-hidden{overflow-x:hidden}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.rounded{border-radius:2px}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-sm{border-radius:2px}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-0{border-width:0}.border-4{border-width:4px}.border-y{border-top-width:1px}.border-b,.border-y{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-l-\[3px\]{border-left-width:3px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-accent{--tw-border-opacity:1;border-color:rgb(3 105 161/var(--tw-border-opacity,1))}.border-dark-hairline{--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.border-error{--tw-border-opacity:1;border-color:rgb(185 28 28/var(--tw-border-opacity,1))}.border-hairline{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-hairline\/80{border-color:rgba(226,232,240,.8)}.border-ink{--tw-border-opacity:1;border-color:rgb(15 23 42/var(--tw-border-opacity,1))}.border-input-underline{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.border-paper{--tw-border-opacity:1;border-color:rgb(255 255 255/var(--tw-border-opacity,1))}.border-success{--tw-border-opacity:1;border-color:rgb(21 128 61/var(--tw-border-opacity,1))}.bg-accent{--tw-bg-opacity:1;background-color:rgb(3 105 161/var(--tw-bg-opacity,1))}.bg-dark-paper{--tw-bg-opacity:1;background-color:rgb(11 17 32/var(--tw-bg-opacity,1))}.bg-error-surface{--tw-bg-opacity:1;background-color:rgb(254 242 242/var(--tw-bg-opacity,1))}.bg-hairline{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.bg-ink{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-paper{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-paper\/35{background-color:hsla(0,0%,100%,.35)}.bg-paper\/75{background-color:hsla(0,0%,100%,.75)}.bg-paper\/85{background-color:hsla(0,0%,100%,.85)}.bg-success{--tw-bg-opacity:1;background-color:rgb(21 128 61/var(--tw-bg-opacity,1))}.bg-success-surface{--tw-bg-opacity:1;background-color:rgb(240 253 244/var(--tw-bg-opacity,1))}.bg-surface{--tw-bg-opacity:1;background-color:rgb(244 248 252/var(--tw-bg-opacity,1))}.bg-transparent{background-color:transparent}.stroke-accent{stroke:#0369a1}.stroke-ink{stroke:#0f172a}.object-cover{-o-object-fit:cover;object-fit:cover}.p-3{padding:.75rem}.p-5{padding:1.25rem}.p-md{padding:16px}.p-xl{padding:32px}.px-0{padding-left:0;padding-right:0}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-lg{padding-left:24px;padding-right:24px}.px-md{padding-left:16px;padding-right:16px}.py-0{padding-top:0;padding-bottom:0}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-lg{padding-top:24px;padding-bottom:24px}.py-md{padding-top:16px;padding-bottom:16px}.py-sm{padding-top:8px;padding-bottom:8px}.py-xl{padding-top:32px;padding-bottom:32px}.py-xs{padding-top:4px;padding-bottom:4px}.pb-lg{padding-bottom:24px}.pb-md{padding-bottom:16px}.pb-sm{padding-bottom:8px}.pb-xs{padding-bottom:4px}.pl-10{padding-left:2.5rem}.pl-3{padding-left:.75rem}.pr-3{padding-right:.75rem}.pr-3\.5{padding-right:.875rem}.pr-md{padding-right:16px}.pt-2{padding-top:.5rem}.pt-5{padding-top:1.25rem}.pt-sm{padding-top:8px}.text-center{text-align:center}.font-body,.font-helper,.font-label{font-family:IBM Plex Sans Thai,sans-serif}.font-mono{font-family:IBM Plex Mono,monospace}.font-title{font-family:IBM Plex Sans Thai,sans-serif}.text-\[15px\]{font-size:15px}.text-\[16px\]{font-size:16px}.text-\[18px\]{font-size:18px}.text-\[28px\]{font-size:28px}.text-\[32px\]{font-size:32px}.text-\[36px\]{font-size:36px}.text-body{font-weight:400}.text-body,.text-body-medium{font-size:14px;line-height:22px;letter-spacing:0}.text-body-medium{font-weight:500}.text-helper{line-height:20px;font-weight:400}.text-helper,.text-label{font-size:13px;letter-spacing:0}.text-label{line-height:18px;font-weight:500}.text-mono-lg{font-size:20px;line-height:28px;letter-spacing:.4px;font-weight:600}.text-mono-md{font-size:14px;line-height:20px;letter-spacing:0;font-weight:400}.text-mono-sm{font-size:12px;line-height:16px;letter-spacing:.2px;font-weight:400}.text-page-title{font-size:24px;line-height:32px;letter-spacing:-.2px;font-weight:600}.text-section-title{font-size:16px;line-height:24px;letter-spacing:0;font-weight:600}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-\[1\.2\]{line-height:1.2}.leading-none{line-height:1}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.text-accent{--tw-text-opacity:1;color:rgb(3 105 161/var(--tw-text-opacity,1))}.text-dark-muted-text{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-error{--tw-text-opacity:1;color:rgb(185 28 28/var(--tw-text-opacity,1))}.text-hairline{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-ink{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-muted-text{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-on-accent,.text-on-ink{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-secondary-text{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-success{--tw-text-opacity:1;color:rgb(21 128 61/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.decoration-input-underline{text-decoration-color:#cbd5e1}.underline-offset-4{text-underline-offset:4px}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-45{opacity:.45}.opacity-75{opacity:.75}.ring-1{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-accent{--tw-ring-opacity:1;--tw-ring-color:rgb(3 105 161/var(--tw-ring-opacity,1))}.blur-2xl{--tw-blur:blur(40px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1)}.duration-state-change,.transition-transform{transition-duration:.15s}.ease-out{transition-timing-function:cubic-bezier(0,0,.2,1)}.ease-state-change{transition-timing-function:ease-out}.placeholder\:text-muted-text::-moz-placeholder{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.placeholder\:text-muted-text::placeholder{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.placeholder\:text-muted-text\/60::-moz-placeholder{color:rgba(100,116,139,.6)}.placeholder\:text-muted-text\/60::placeholder{color:rgba(100,116,139,.6)}.focus-within\:border-accent:focus-within{--tw-border-opacity:1;border-color:rgb(3 105 161/var(--tw-border-opacity,1))}.focus-within\:ring-1:focus-within{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus-within\:ring-accent:focus-within{--tw-ring-opacity:1;--tw-ring-color:rgb(3 105 161/var(--tw-ring-opacity,1))}.hover\:border-accent:hover{--tw-border-opacity:1;border-color:rgb(3 105 161/var(--tw-border-opacity,1))}.hover\:border-ink:hover{--tw-border-opacity:1;border-color:rgb(15 23 42/var(--tw-border-opacity,1))}.hover\:bg-accent\/90:hover{background-color:rgba(3,105,161,.9)}.hover\:bg-paper:hover{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.hover\:bg-secondary-text:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.hover\:bg-surface:hover{--tw-bg-opacity:1;background-color:rgb(244 248 252/var(--tw-bg-opacity,1))}.hover\:text-error:hover{--tw-text-opacity:1;color:rgb(185 28 28/var(--tw-text-opacity,1))}.hover\:text-ink:hover{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.focus\:border-accent:focus{--tw-border-opacity:1;border-color:rgb(3 105 161/var(--tw-border-opacity,1))}.focus\:border-ink:focus{--tw-border-opacity:1;border-color:rgb(15 23 42/var(--tw-border-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-0:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(var(--tw-ring-offset-width)) var(--tw-ring-color)}.focus\:ring-0:focus,.focus\:ring-1:focus{box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-1:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color)}.focus\:ring-accent:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(3 105 161/var(--tw-ring-opacity,1))}.focus\:ring-offset-0:focus{--tw-ring-offset-width:0px}.focus-visible\:outline:focus-visible{outline-style:solid}.focus-visible\:outline-2:focus-visible{outline-width:2px}.focus-visible\:outline-offset-2:focus-visible{outline-offset:2px}.focus-visible\:outline-accent:focus-visible{outline-color:#0369a1}.focus-visible\:ring-1:focus-visible{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus-visible\:ring-accent:focus-visible{--tw-ring-opacity:1;--tw-ring-color:rgb(3 105 161/var(--tw-ring-opacity,1))}.disabled\:cursor-not-allowed:disabled{cursor:not-allowed}.disabled\:opacity-45:disabled{opacity:.45}.group:hover .group-hover\:-translate-y-0\.5{--tw-translate-y:-0.125rem}.group:hover .group-hover\:-translate-y-0\.5,.group:hover .group-hover\:translate-x-0\.5{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:translate-x-0\.5{--tw-translate-x:0.125rem}.group:hover .group-hover\:text-accent{--tw-text-opacity:1;color:rgb(3 105 161/var(--tw-text-opacity,1))}.group:hover .group-hover\:underline{text-decoration-line:underline}.dark\:border-dark-error:is(.dark *){--tw-border-opacity:1;border-color:rgb(248 113 113/var(--tw-border-opacity,1))}.dark\:border-dark-hairline:is(.dark *){--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.dark\:border-dark-hairline\/80:is(.dark *){border-color:rgba(30,41,59,.8)}.dark\:border-dark-input-underline:is(.dark *){--tw-border-opacity:1;border-color:rgb(51 65 85/var(--tw-border-opacity,1))}.dark\:bg-dark-accent:is(.dark *){--tw-bg-opacity:1;background-color:rgb(56 189 248/var(--tw-bg-opacity,1))}.dark\:bg-dark-error-surface:is(.dark *){--tw-bg-opacity:1;background-color:rgb(45 20 23/var(--tw-bg-opacity,1))}.dark\:bg-dark-ink:is(.dark *){--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.dark\:bg-dark-paper:is(.dark *){--tw-bg-opacity:1;background-color:rgb(11 17 32/var(--tw-bg-opacity,1))}.dark\:bg-dark-paper\/75:is(.dark *){background-color:rgba(11,17,32,.75)}.dark\:bg-dark-surface:is(.dark *){--tw-bg-opacity:1;background-color:rgb(19 28 49/var(--tw-bg-opacity,1))}.dark\:stroke-dark-accent:is(.dark *){stroke:#38bdf8}.dark\:stroke-dark-ink:is(.dark *){stroke:#f1f5f9}.dark\:text-dark-accent:is(.dark *){--tw-text-opacity:1;color:rgb(56 189 248/var(--tw-text-opacity,1))}.dark\:text-dark-error:is(.dark *){--tw-text-opacity:1;color:rgb(248 113 113/var(--tw-text-opacity,1))}.dark\:text-dark-hairline:is(.dark *){--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.dark\:text-dark-ink:is(.dark *){--tw-text-opacity:1;color:rgb(241 245 249/var(--tw-text-opacity,1))}.dark\:text-dark-muted-text:is(.dark *){--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.dark\:text-dark-on-accent:is(.dark *){--tw-text-opacity:1;color:rgb(11 17 32/var(--tw-text-opacity,1))}.dark\:text-dark-on-ink:is(.dark *){--tw-text-opacity:1;color:rgb(11 17 32/var(--tw-text-opacity,1))}.dark\:text-dark-secondary-text:is(.dark *){--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.dark\:text-dark-success:is(.dark *){--tw-text-opacity:1;color:rgb(74 222 128/var(--tw-text-opacity,1))}.dark\:decoration-dark-input-underline:is(.dark *){text-decoration-color:#334155}.dark\:placeholder\:text-dark-muted-text\/60:is(.dark *)::-moz-placeholder{color:rgba(148,163,184,.6)}.dark\:placeholder\:text-dark-muted-text\/60:is(.dark *)::placeholder{color:rgba(148,163,184,.6)}.dark\:hover\:border-dark-accent:hover:is(.dark *){--tw-border-opacity:1;border-color:rgb(56 189 248/var(--tw-border-opacity,1))}.dark\:hover\:border-dark-ink:hover:is(.dark *){--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.dark\:hover\:bg-dark-secondary-text:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(203 213 225/var(--tw-bg-opacity,1))}.dark\:hover\:text-dark-error:hover:is(.dark *){--tw-text-opacity:1;color:rgb(248 113 113/var(--tw-text-opacity,1))}.dark\:hover\:text-dark-ink:hover:is(.dark *){--tw-text-opacity:1;color:rgb(241 245 249/var(--tw-text-opacity,1))}.dark\:focus\:border-dark-ink:focus:is(.dark *){--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.dark\:focus-visible\:outline-dark-accent:focus-visible:is(.dark *){outline-color:#38bdf8}.group:hover .dark\:group-hover\:text-dark-accent:is(.dark *){--tw-text-opacity:1;color:rgb(56 189 248/var(--tw-text-opacity,1))}@media (min-width:768px){.md\:bottom-1{bottom:.25rem}.md\:right-1{right:.25rem}.md\:right-md{right:16px}.md\:top-md{top:16px}.md\:col-span-2{grid-column:span 2/span 2}.md\:-mt-\[68px\]{margin-top:-68px}.md\:mt-lg{margin-top:24px}.md\:inline{display:inline}.md\:hidden{display:none}.md\:h-10{height:2.5rem}.md\:h-8{height:2rem}.md\:h-9{height:2.25rem}.md\:h-\[136px\]{height:136px}.md\:h-\[160px\]{height:160px}.md\:h-\[26px\]{height:26px}.md\:min-h-\[1024px\]{min-height:1024px}.md\:w-10{width:2.5rem}.md\:w-16{width:4rem}.md\:w-8{width:2rem}.md\:w-\[136px\]{width:136px}.md\:w-\[172px\]{width:172px}.md\:w-\[26px\]{width:26px}.md\:max-w-\[54rem\]{max-width:54rem}.md\:flex-none{flex:none}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.md\:flex-row{flex-direction:row}.md\:items-start{align-items:flex-start}.md\:items-center{align-items:center}.md\:gap-1\.5{gap:.375rem}.md\:gap-3{gap:.75rem}.md\:gap-lg{gap:24px}.md\:gap-md{gap:16px}.md\:gap-xl{gap:32px}.md\:gap-x-0{-moz-column-gap:0;column-gap:0}.md\:divide-x>:not([hidden])~:not([hidden]){--tw-divide-x-reverse:0;border-right-width:calc(1px*var(--tw-divide-x-reverse));border-left-width:calc(1px*(1 - var(--tw-divide-x-reverse)))}.md\:p-lg{padding:24px}.md\:px-2xl{padding-left:48px;padding-right:48px}.md\:px-3\.5{padding-left:.875rem;padding-right:.875rem}.md\:px-3xl{padding-left:64px;padding-right:64px}.md\:px-lg{padding-left:24px;padding-right:24px}.md\:px-md{padding-left:16px;padding-right:16px}.md\:px-xl{padding-left:32px;padding-right:32px}.md\:py-2xl{padding-top:48px;padding-bottom:48px}.md\:py-5{padding-top:1.25rem;padding-bottom:1.25rem}.md\:py-sm{padding-top:8px;padding-bottom:8px}.md\:py-xl{padding-top:32px}.md\:pb-xl,.md\:py-xl{padding-bottom:32px}.md\:pl-md{padding-left:16px}.md\:pr-lg{padding-right:24px}.md\:pr-md{padding-right:16px}.md\:pt-2\.5{padding-top:.625rem}.md\:pt-lg{padding-top:24px}.md\:text-\[17px\]{font-size:17px}.md\:text-\[36px\]{font-size:36px}.md\:text-\[48px\]{font-size:48px}.md\:text-body{font-weight:400}.md\:text-body,.md\:text-body-medium{font-size:14px;line-height:22px;letter-spacing:0}.md\:text-body-medium,.md\:text-label{font-weight:500}.md\:text-label{font-size:13px;line-height:18px;letter-spacing:0}}@media (min-width:1024px){.lg\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}}</style>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans+Thai:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    @keyframes unyx-marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .unyx-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: unyx-marquee 26s linear infinite;
+    }
+    .unyx-marquee-wrap:hover .unyx-marquee-track {
+      animation-play-state: paused;
+    }
+    @media (max-width: 767px) {
+      .unyx-marquee-track { animation-duration: 22s; }
+    }
+    .app-page[hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-paper text-ink font-body antialiased">
+  <div data-page="login" class="app-page bg-paper dark:bg-dark-paper text-ink dark:text-dark-ink font-body antialiased transition-colors duration-state-change ease-state-change" hidden>
+<div class="min-h-[884px] md:min-h-[1024px] flex flex-col justify-between px-lg md:px-3xl py-lg md:py-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Top-right bilingual switcher & theme toggle -->
+    <header class="w-full flex items-center justify-end gap-md">
+      <nav aria-label="Language switcher" class="flex items-center gap-sm font-mono text-mono-sm">
+        <button type="button" data-lang-btn="th" class="text-ink dark:text-dark-ink underline underline-offset-4 transition-colors duration-state-change ease-state-change">TH</button>
+        <span class="text-muted-text dark:text-dark-muted-text" aria-hidden="true">/</span>
+        <button type="button" data-lang-btn="en" class="text-muted-text dark:text-dark-muted-text hover:text-ink dark:hover:text-dark-ink transition-colors duration-state-change ease-state-change">EN</button>
+      </nav>
+      <span class="text-hairline dark:text-dark-hairline" aria-hidden="true">|</span>
+      <button id="theme-toggle" type="button" aria-label="สลับโหมดมืด" class="w-7 h-7 inline-flex items-center justify-center rounded text-muted-text dark:text-dark-muted-text hover:text-ink dark:hover:text-dark-ink transition-colors duration-state-change ease-state-change">
+        <span id="theme-icon" class="material-symbols-outlined text-[16px]" aria-hidden="true">dark_mode</span>
+      </button>
+    </header>
+
+    <!-- Centered narrow editorial column -->
+    <section class="w-full max-w-[21rem] mx-auto my-auto py-lg md:py-xl flex flex-col gap-xl">
+      <!-- Studio mark & heading -->
+      <div class="flex flex-col gap-md">
+        <div class="flex items-center gap-sm" aria-label="U-NYX Studio">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="22" height="22" rx="2" class="stroke-ink dark:stroke-dark-ink" stroke-width="1.5"></rect>
+            <path d="M7.5 7V13.5C7.5 15.7091 9.29086 17.5 11.5 17.5H12.5C14.7091 17.5 16.5 15.7091 16.5 13.5V7" class="stroke-accent dark:stroke-dark-accent" stroke-width="1.75" stroke-linecap="square"></path>
+          </svg>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink dark:text-dark-ink tracking-wider">U-NYX</span>
+        </div>
+
+        <div class="flex flex-col gap-xs">
+          <h1 data-design-text-token="page-title" data-i18n="heading" class="font-title text-page-title text-ink dark:text-dark-ink text-balance">เข้าสู่ระบบ U-NYX</h1>
+          <p data-design-text-token="helper" data-i18n="subtitle" class="font-helper text-helper text-muted-text dark:text-dark-muted-text text-pretty">พอร์ทัลสำหรับสมาชิกและผู้ร่วมพัฒนาในเครือสตูดิโอ</p>
+        </div>
+      </div>
+
+      <!-- Dynamic status message slot (hidden by default; shown on forgot-password or validation error) -->
+      <div id="status-banner" class="hidden" role="alert"></div>
+
+      <!-- Sign In Form -->
+      <form id="signin-form" class="flex flex-col gap-lg" novalidate>
+        <label data-component-id="checkbox-remember" data-component-type="input-field" data-component-variant="checkbox" class="inline-flex items-center gap-sm cursor-pointer">
+          <input id="remember-me" type="checkbox" class="w-4 h-4 rounded-sm border-input-underline dark:border-dark-input-underline text-accent dark:text-dark-accent focus:ring-0 focus:ring-offset-0 bg-transparent">
+          <span data-design-text-token="helper" data-i18n="remember" class="font-helper text-helper text-secondary-text dark:text-dark-secondary-text">จดจำการเข้าสู่ระบบ</span>
+        </label>
+
+        <button id="google-login" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full h-11 px-md bg-surface dark:bg-dark-surface text-ink dark:text-dark-ink border border-input-underline dark:border-dark-input-underline rounded font-label text-label inline-flex items-center justify-center gap-sm transition-colors duration-state-change ease-state-change hover:border-ink dark:hover:border-dark-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent dark:focus-visible:outline-dark-accent">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"></path>
+            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+          </svg>
+          <span data-design-text-token="label" data-i18n="google">ดำเนินการต่อด้วย Google</span>
+        </button>
+      </form>
+    </section>
+
+    <!-- Monospace footer -->
+    <footer class="w-full max-w-[21rem] mx-auto text-center">
+      <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-muted-text dark:text-dark-muted-text">© 2026 UNYX TEAM</p>
+    </footer>
+  </div>
+</div>
+<div data-page="setup" class="app-page bg-paper dark:bg-dark-paper text-ink dark:text-dark-ink font-body antialiased transition-colors duration-state-change ease-state-change" hidden>
+<div class="min-h-[884px] md:min-h-[1024px] flex flex-col justify-between px-lg md:px-3xl py-lg md:py-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Top-right bilingual switcher & theme toggle -->
+    <header class="w-full flex items-center justify-end gap-md">
+      <nav aria-label="Language switcher" class="flex items-center gap-sm font-mono text-mono-sm">
+        <button type="button" data-lang-btn="th" class="text-ink dark:text-dark-ink underline underline-offset-4 transition-colors duration-state-change ease-state-change">TH</button>
+        <span class="text-muted-text dark:text-dark-muted-text" aria-hidden="true">/</span>
+        <button type="button" data-lang-btn="en" class="text-muted-text dark:text-dark-muted-text hover:text-ink dark:hover:text-dark-ink transition-colors duration-state-change ease-state-change">EN</button>
+      </nav>
+      <span class="text-hairline dark:text-dark-hairline" aria-hidden="true">|</span>
+      <button id="theme-toggle-setup" type="button" aria-label="สลับโหมดมืด" class="w-7 h-7 inline-flex items-center justify-center rounded text-muted-text dark:text-dark-muted-text hover:text-ink dark:hover:text-dark-ink transition-colors duration-state-change ease-state-change">
+        <span id="theme-icon-setup" class="material-symbols-outlined text-[16px]" aria-hidden="true">dark_mode</span>
+      </button>
+    </header>
+
+    <!-- Centered narrow editorial column -->
+    <section class="w-full max-w-[21rem] mx-auto my-auto py-lg md:py-xl flex flex-col gap-xl">
+      <div class="flex flex-col gap-md">
+        <!-- Small green success line with check mark -->
+        <div role="status" data-component-id="alert-inline-check" data-component-type="alert" data-component-variant="success" class="flex items-center gap-xs text-success dark:text-dark-success">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>
+          <span data-design-text-token="helper" data-i18n="googleSuccess" class="font-helper text-helper text-success dark:text-dark-success">เชื่อมต่อบัญชี Google สำเร็จ</span>
+        </div>
+
+        <div class="flex flex-col gap-xs">
+          <h1 data-design-text-token="page-title" data-i18n="heading" class="font-title text-page-title text-ink dark:text-dark-ink text-balance">ตั้งค่าบัญชี U-NYX</h1>
+          <p data-design-text-token="helper" data-i18n="subtitle" class="font-helper text-helper text-muted-text dark:text-dark-muted-text text-pretty">บันทึกข้อมูลและตั้งรหัสผ่านสำหรับใช้งานพอร์ทัล</p>
+        </div>
+      </div>
+
+      <!-- Read-only assigned ID in large monospace accent text with copy button -->
+      <div data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-xs w-full pb-sm border-b border-hairline dark:border-dark-hairline">
+        <span data-design-text-token="label" data-i18n="assignedLabel" class="font-label text-label text-muted-text dark:text-dark-muted-text">รหัสประจำตัวที่ได้รับ (ID)</span>
+        <div class="flex items-center justify-between gap-sm">
+          <span id="assigned-id" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-accent dark:text-dark-accent">UNYX-0419</span>
+          <button id="copy-id-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="คัดลอกรหัสประจำตัว" class="w-8 h-8 inline-flex items-center justify-center rounded border border-hairline dark:border-dark-hairline bg-surface dark:bg-dark-surface text-secondary-text dark:text-dark-secondary-text transition-colors duration-state-change ease-state-change hover:border-ink dark:hover:border-dark-ink hover:text-ink dark:hover:text-dark-ink">
+            <span id="copy-icon" class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Setup Form -->
+      <form class="flex flex-col gap-lg" novalidate>
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs w-full">
+          <span data-design-text-token="label" data-i18n="nameLabel" class="font-label text-label text-muted-text dark:text-dark-muted-text">ชื่อ-นามสกุล</span>
+          <input type="text" value="กฤตภาส วงศ์สุวรรณ" autocomplete="name" class="w-full bg-transparent border-0 border-b border-input-underline dark:border-dark-input-underline px-0 py-sm font-body text-body text-ink dark:text-dark-ink placeholder:text-muted-text/60 dark:placeholder:text-dark-muted-text/60 focus:ring-0 focus:border-ink dark:focus:border-dark-ink transition-colors duration-state-change ease-state-change">
+        </label>
+
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-xs w-full">
+          <span data-design-text-token="label" data-i18n="newPwLabel" class="font-label text-label text-muted-text dark:text-dark-muted-text">รหัสผ่านใหม่</span>
+          <input type="password" placeholder="••••••••" autocomplete="new-password" class="w-full bg-transparent border-0 border-b border-input-underline dark:border-dark-input-underline px-0 py-sm font-body text-body text-ink dark:text-dark-ink placeholder:text-muted-text/60 dark:placeholder:text-dark-muted-text/60 focus:ring-0 focus:border-ink dark:focus:border-dark-ink transition-colors duration-state-change ease-state-change">
+        </label>
+
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-xs w-full">
+          <span data-design-text-token="label" data-i18n="confirmPwLabel" class="font-label text-label text-muted-text dark:text-dark-muted-text">ยืนยันรหัสผ่านใหม่</span>
+          <input type="password" placeholder="••••••••" autocomplete="new-password" class="w-full bg-transparent border-0 border-b border-input-underline dark:border-dark-input-underline px-0 py-sm font-body text-body text-ink dark:text-dark-ink placeholder:text-muted-text/60 dark:placeholder:text-dark-muted-text/60 focus:ring-0 focus:border-ink dark:focus:border-dark-ink transition-colors duration-state-change ease-state-change">
+        </label>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full h-11 px-md bg-ink dark:bg-dark-ink text-on-ink dark:text-dark-on-ink rounded font-label text-label transition-colors duration-state-change ease-state-change hover:bg-secondary-text dark:hover:bg-dark-secondary-text focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent dark:focus-visible:outline-dark-accent">
+          <span data-design-text-token="label" data-i18n="submit">บันทึกการตั้งค่า</span>
+        </button>
+      </form>
+
+      <!-- Back link with left arrow -->
+      <div>
+        <a href="#login" class="inline-flex items-center gap-xs font-helper text-helper text-secondary-text dark:text-dark-secondary-text hover:text-ink dark:hover:text-dark-ink transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="helper" data-i18n="back">กลับไปหน้าเข้าสู่ระบบ</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Monospace footer -->
+    <footer class="w-full max-w-[21rem] mx-auto text-center">
+      <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-muted-text dark:text-dark-muted-text">© 2026 UNYX TEAM</p>
+    </footer>
+  </div>
+</div>
+<div data-page="home" class="app-page bg-surface dark:bg-dark-paper text-ink dark:text-dark-ink font-body antialiased transition-colors duration-state-change ease-state-change" hidden>
+<div class="min-h-[884px] md:min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- 56px Top Bar -->
+    <header data-component-id="top-bar-shell" data-component-type="avatar" data-component-variant="initials" class="sticky top-0 z-20 w-full h-[56px] bg-paper/75 dark:bg-dark-paper/75 backdrop-blur-md border-b border-hairline/80 dark:border-dark-hairline/80 px-lg md:px-2xl flex items-center justify-between gap-sm shrink-0">
+      <a href="#profile" class="flex items-center gap-sm min-w-0 group">
+        <div data-component-id="avatar-initials-sm" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="กฤตภาส วงศ์สุวรรณ" class="w-8 h-8 rounded-full bg-accent dark:bg-dark-accent text-on-accent dark:text-dark-on-accent flex items-center justify-center shrink-0">
+          <span data-design-text-token="label" class="font-label text-label text-on-accent dark:text-dark-on-accent">ก</span>
+        </div>
+        <span data-design-text-token="body-medium" class="font-body text-body-medium text-ink dark:text-dark-ink truncate group-hover:underline decoration-input-underline dark:decoration-dark-input-underline underline-offset-4">กฤตภาส วงศ์สุวรรณ</span>
+      </a>
+      <div class="flex items-center gap-sm md:gap-md shrink-0">
+        <button id="theme-toggle-home" type="button" aria-label="สลับโหมดมืด" class="w-7 h-7 inline-flex items-center justify-center rounded text-muted-text dark:text-dark-muted-text hover:text-ink dark:hover:text-dark-ink transition-colors duration-state-change ease-state-change">
+          <span id="theme-icon-home" class="material-symbols-outlined text-[16px]" aria-hidden="true">dark_mode</span>
+        </button>
+        <button id="logout-btn" data-component-id="button-signout" data-component-type="button" data-component-variant="destructive" type="button" class="font-label text-label text-secondary-text dark:text-dark-secondary-text transition-colors duration-state-change ease-state-change hover:text-error dark:hover:text-dark-error shrink-0">
+          <span data-design-text-token="label">ออกจากระบบ</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Editorial Content -->
+    <section class="w-full max-w-[44rem] md:max-w-[54rem] mx-auto px-md md:px-lg py-xl md:py-2xl flex-1 flex flex-col gap-lg md:gap-xl">
+      <div class="flex flex-col items-center text-center gap-sm py-xs md:py-sm">
+        <h1 class="font-title text-[28px] md:text-[36px] leading-[1.2] tracking-tight font-semibold text-ink dark:text-dark-ink">พอร์ทัลสตูดิโอ U-NYX</h1>
+        <p data-design-text-token="helper" class="font-helper text-helper md:text-body text-secondary-text dark:text-dark-muted-text max-w-[34rem]">เข้าถึงเครื่องมือ บันทึกการทำงาน และโปรเจกต์ทั้งหมดของทีมได้จากที่เดียว</p>
+        <div class="w-12 md:w-16 h-0.5 bg-accent dark:bg-dark-accent mt-xs" aria-hidden="true"></div>
+      </div>
+
+      <!-- Pure Running Text Ticker -->
+      <div id="announcement-bar" role="region" aria-label="ประกาศล่าสุด" class="unyx-marquee-wrap w-full overflow-hidden py-2 border-y border-hairline dark:border-dark-hairline" style="-webkit-mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent); mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);">
+        <div class="unyx-marquee-track">
+          <div class="flex items-center gap-md md:gap-lg pr-md md:pr-lg shrink-0 font-body text-helper md:text-body text-secondary-text dark:text-dark-muted-text whitespace-nowrap">
+            <span>U-NYX Design System v2.4 พร้อมใช้งานแล้ว — รองรับโหมดมืดและหน้าโปรไฟล์ใหม่</span>
+            <span class="text-accent dark:text-dark-accent font-mono" aria-hidden="true">·</span>
+            <span>Build &amp; Deploy Logs: ปล่อยอัปเดตพอร์ทัล v2.4.1 สำเร็จ</span>
+            <span class="text-accent dark:text-dark-accent font-mono" aria-hidden="true">·</span>
+            <span>Client Sandbox เปิดให้พรีวิวต้นแบบสำหรับลูกค้าแล้ว</span>
+            <span class="text-accent dark:text-dark-accent font-mono" aria-hidden="true">·</span>
+          </div>
+          <div class="flex items-center gap-md md:gap-lg pr-md md:pr-lg shrink-0 font-body text-helper md:text-body text-secondary-text dark:text-dark-muted-text whitespace-nowrap" aria-hidden="true">
+            <span>U-NYX Design System v2.4 พร้อมใช้งานแล้ว — รองรับโหมดมืดและหน้าโปรไฟล์ใหม่</span>
+            <span class="text-accent dark:text-dark-accent font-mono">·</span>
+            <span>Build &amp; Deploy Logs: ปล่อยอัปเดตพอร์ทัล v2.4.1 สำเร็จ</span>
+            <span class="text-accent dark:text-dark-accent font-mono">·</span>
+            <span>Client Sandbox เปิดให้พรีวิวต้นแบบสำหรับลูกค้าแล้ว</span>
+            <span class="text-accent dark:text-dark-accent font-mono">·</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Separated Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-md">
+        <!-- Card 01 -->
+        <a href="#journal" class="group flex flex-col justify-between gap-3 md:gap-md p-md md:p-lg rounded-xl bg-paper dark:bg-dark-surface border border-hairline dark:border-dark-hairline transition-colors duration-state-change ease-state-change hover:border-accent dark:hover:border-dark-accent">
+          <div class="flex items-center md:items-start justify-between gap-sm md:gap-md">
+            <div class="flex items-center gap-sm">
+              <div class="w-9 h-9 md:w-10 md:h-10 bg-surface dark:bg-dark-paper border border-hairline dark:border-dark-hairline rounded-lg flex items-center justify-center shrink-0 font-mono text-mono-sm font-medium text-ink dark:text-dark-ink">UX</div>
+              <span class="font-mono text-mono-sm text-muted-text dark:text-dark-muted-text tabular-nums">01</span>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-muted-text dark:text-dark-muted-text transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-accent dark:group-hover:text-dark-accent" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="space-y-xs">
+            <h2 data-design-text-token="section-title" class="font-title text-section-title text-ink dark:text-dark-ink">U-NYX Studio Journal</h2>
+            <p data-design-text-token="helper" class="font-helper text-helper text-muted-text dark:text-dark-muted-text">บันทึกการออกแบบและบทความเทคนิคจากทีมพัฒนา</p>
+          </div>
+          <div class="pt-sm border-t border-hairline dark:border-dark-hairline flex items-center justify-between gap-sm">
+            <span class="font-mono text-mono-sm text-secondary-text dark:text-dark-secondary-text">journal.unyx.team</span>
+            <div class="flex items-center gap-md shrink-0">
+              <span class="inline-flex items-center gap-1 font-mono text-mono-sm text-muted-text dark:text-dark-muted-text tabular-nums">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">visibility</span>
+                <span>1,284</span>
+              </span>
+              <span class="font-mono text-mono-sm text-accent dark:text-dark-accent">เปิดใช้งาน</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 02 -->
+        <a href="#tokens" class="group flex flex-col justify-between gap-3 md:gap-md p-md md:p-lg rounded-xl bg-paper dark:bg-dark-surface border border-hairline dark:border-dark-hairline transition-colors duration-state-change ease-state-change hover:border-accent dark:hover:border-dark-accent">
+          <div class="flex items-center md:items-start justify-between gap-sm md:gap-md">
+            <div class="flex items-center gap-sm">
+              <div class="w-9 h-9 md:w-10 md:h-10 bg-surface dark:bg-dark-paper border border-hairline dark:border-dark-hairline rounded-lg flex items-center justify-center shrink-0 font-mono text-mono-sm font-medium text-accent dark:text-dark-accent">DS</div>
+              <span class="font-mono text-mono-sm text-muted-text dark:text-dark-muted-text tabular-nums">02</span>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-muted-text dark:text-dark-muted-text transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-accent dark:group-hover:text-dark-accent" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="space-y-xs">
+            <h2 data-design-text-token="section-title" class="font-title text-section-title text-ink dark:text-dark-ink">U-NYX Design Tokens</h2>
+            <p data-design-text-token="helper" class="font-helper text-helper text-muted-text dark:text-dark-muted-text">คลังระบบออกแบบ ฟอนต์ และคอมโพเนนต์กลางของสตูดิโอ</p>
+          </div>
+          <div class="pt-sm border-t border-hairline dark:border-dark-hairline flex items-center justify-between gap-sm">
+            <span class="font-mono text-mono-sm text-secondary-text dark:text-dark-secondary-text">tokens.unyx.team</span>
+            <div class="flex items-center gap-md shrink-0">
+              <span class="inline-flex items-center gap-1 font-mono text-mono-sm text-muted-text dark:text-dark-muted-text tabular-nums">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">visibility</span>
+                <span>3,920</span>
+              </span>
+              <span class="font-mono text-mono-sm text-accent dark:text-dark-accent">เปิดใช้งาน</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 03 -->
+        <a href="#sandbox" class="group flex flex-col justify-between gap-3 md:gap-md p-md md:p-lg rounded-xl bg-paper dark:bg-dark-surface border border-hairline dark:border-dark-hairline transition-colors duration-state-change ease-state-change hover:border-accent dark:hover:border-dark-accent">
+          <div class="flex items-center md:items-start justify-between gap-sm md:gap-md">
+            <div class="flex items-center gap-sm">
+              <div class="w-9 h-9 md:w-10 md:h-10 bg-surface dark:bg-dark-paper border border-hairline dark:border-dark-hairline rounded-lg flex items-center justify-center shrink-0 font-mono text-mono-sm font-medium text-ink dark:text-dark-ink">SB</div>
+              <span class="font-mono text-mono-sm text-muted-text dark:text-dark-muted-text tabular-nums">03</span>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-muted-text dark:text-dark-muted-text transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-accent dark:group-hover:text-dark-accent" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="space-y-xs">
+            <h2 data-design-text-token="section-title" class="font-title text-section-title text-ink dark:text-dark-ink">Client Sandbox</h2>
+            <p data-design-text-token="helper" class="font-helper text-helper text-muted-text dark:text-dark-muted-text">พื้นที่ทดสอบพรีวิวและส่งมอบงานต้นแบบให้ลูกค้า</p>
+          </div>
+          <div class="pt-sm border-t border-hairline dark:border-dark-hairline flex items-center justify-between gap-sm">
+            <span class="font-mono text-mono-sm text-secondary-text dark:text-dark-secondary-text">sandbox.unyx.team</span>
+            <div class="flex items-center gap-md shrink-0">
+              <span class="inline-flex items-center gap-1 font-mono text-mono-sm text-muted-text dark:text-dark-muted-text tabular-nums">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">visibility</span>
+                <span>842</span>
+              </span>
+              <span class="font-mono text-mono-sm text-accent dark:text-dark-accent">เปิดใช้งาน</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 04 -->
+        <a href="#builds" class="group flex flex-col justify-between gap-3 md:gap-md p-md md:p-lg rounded-xl bg-paper dark:bg-dark-surface border border-hairline dark:border-dark-hairline transition-colors duration-state-change ease-state-change hover:border-accent dark:hover:border-dark-accent">
+          <div class="flex items-center md:items-start justify-between gap-sm md:gap-md">
+            <div class="flex items-center gap-sm">
+              <div class="w-9 h-9 md:w-10 md:h-10 bg-surface dark:bg-dark-paper border border-hairline dark:border-dark-hairline rounded-lg flex items-center justify-center shrink-0 font-mono text-mono-sm font-medium text-ink dark:text-dark-ink">CI</div>
+              <span class="font-mono text-mono-sm text-muted-text dark:text-dark-muted-text tabular-nums">04</span>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-muted-text dark:text-dark-muted-text transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-accent dark:group-hover:text-dark-accent" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="space-y-xs">
+            <h2 data-design-text-token="section-title" class="font-title text-section-title text-ink dark:text-dark-ink">Build &amp; Deploy Logs</h2>
+            <p data-design-text-token="helper" class="font-helper text-helper text-muted-text dark:text-dark-muted-text">สถานะการคอมไพล์และประวัติการปล่อยเวอร์ชันล่าสุด</p>
+          </div>
+          <div class="pt-sm border-t border-hairline dark:border-dark-hairline flex items-center justify-between gap-sm">
+            <span class="font-mono text-mono-sm text-secondary-text dark:text-dark-secondary-text">builds.unyx.team</span>
+            <div class="flex items-center gap-md shrink-0">
+              <span class="inline-flex items-center gap-1 font-mono text-mono-sm text-muted-text dark:text-dark-muted-text tabular-nums">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">visibility</span>
+                <span>2,145</span>
+              </span>
+              <span class="font-mono text-mono-sm text-accent dark:text-dark-accent">เปิดใช้งาน</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 05 (Full width span on 2-col grid) -->
+        <a href="#wiki" class="md:col-span-2 group flex flex-col justify-between gap-3 md:gap-md p-md md:p-lg rounded-xl bg-paper dark:bg-dark-surface border border-hairline dark:border-dark-hairline transition-colors duration-state-change ease-state-change hover:border-accent dark:hover:border-dark-accent">
+          <div class="flex items-center md:items-start justify-between gap-sm md:gap-md">
+            <div class="flex items-center gap-sm">
+              <div class="w-9 h-9 md:w-10 md:h-10 bg-surface dark:bg-dark-paper border border-hairline dark:border-dark-hairline rounded-lg flex items-center justify-center shrink-0 font-mono text-mono-sm font-medium text-ink dark:text-dark-ink">WK</div>
+              <span class="font-mono text-mono-sm text-muted-text dark:text-dark-muted-text tabular-nums">05</span>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-muted-text dark:text-dark-muted-text transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-accent dark:group-hover:text-dark-accent" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="space-y-xs">
+            <h2 data-design-text-token="section-title" class="font-title text-section-title text-ink dark:text-dark-ink">Internal Wiki &amp; Notes</h2>
+            <p data-design-text-token="helper" class="font-helper text-helper text-muted-text dark:text-dark-muted-text">คู่มือการทำงาน โครงสร้างโปรเจกต์ และบันทึกการประชุม</p>
+          </div>
+          <div class="pt-sm border-t border-hairline dark:border-dark-hairline flex items-center justify-between gap-sm">
+            <span class="font-mono text-mono-sm text-secondary-text dark:text-dark-secondary-text">wiki.unyx.team</span>
+            <div class="flex items-center gap-md shrink-0">
+              <span class="inline-flex items-center gap-1 font-mono text-mono-sm text-muted-text dark:text-dark-muted-text tabular-nums">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">visibility</span>
+                <span>1,610</span>
+              </span>
+              <span class="font-mono text-mono-sm text-accent dark:text-dark-accent">เปิดใช้งาน</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Monospace footer -->
+    <footer class="w-full max-w-[44rem] md:max-w-[54rem] mx-auto px-lg py-lg md:py-xl">
+      <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-text dark:text-dark-muted-text text-center">© 2026 UNYX TEAM</p>
+    </footer>
+  </div>
+</div>
+<div data-page="profile" class="app-page relative min-h-[884px] md:min-h-[1024px] flex items-start md:items-center justify-center p-3 md:py-2xl md:px-lg bg-surface text-ink overflow-x-hidden" hidden>
+<!-- Full-screen soft pastel sky-and-cloud backdrop -->
+  <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrGI--fcInYTTiCrHJmL1KpXrwdpQYwxsG8eZPv3pPVl1qL3PnCD9IMQCn1ppJzK7LENvDSiPW6GiREmfh4bqBIXULEI88nrS2qx8QxSjG2QjlStQCS2fFMqP8NNke_ZL6A9e75psblSJ6-Lm91OE8har9UrSwOaAJyRc4k4jS4_IL4rqLUfhYlZrJIV7O_GfdAibLaRi0VDyP5PrvsSEobwSmzAPsby4-Tfpqzhdp3SGuBX0SLzCQuyb1f_6lZu8" alt="Pastel sky backdrop" class="w-full h-full object-cover scale-110 blur-2xl opacity-75">
+    <div class="absolute inset-0 bg-paper/35"></div>
+  </div>
+
+  <!-- Profile Panel: full width on mobile, 640px centered on desktop -->
+  <section class="relative z-10 w-full max-w-[640px] bg-paper border border-hairline rounded-2xl overflow-hidden">
+    <!-- Top Banner (120px mobile, 160px desktop) -->
+    <div class="relative h-[120px] md:h-[160px] w-full overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrGI--fcInYTTiCrHJmL1KpXrwdpQYwxsG8eZPv3pPVl1qL3PnCD9IMQCn1ppJzK7LENvDSiPW6GiREmfh4bqBIXULEI88nrS2qx8QxSjG2QjlStQCS2fFMqP8NNke_ZL6A9e75psblSJ6-Lm91OE8har9UrSwOaAJyRc4k4jS4_IL4rqLUfhYlZrJIV7O_GfdAibLaRi0VDyP5PrvsSEobwSmzAPsby4-Tfpqzhdp3SGuBX0SLzCQuyb1f_6lZu8" alt="Profile banner" class="w-full h-full object-cover">
+      <button type="button" aria-label="ปิดหน้าต่างโปรไฟล์" class="absolute top-3 right-3 md:top-md md:right-md w-8 h-8 rounded-lg flex items-center justify-center bg-paper/85 hover:bg-paper border border-hairline text-secondary-text transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <!-- Panel Body -->
+    <div class="px-5 md:px-xl pb-lg md:pb-xl">
+      <!-- Header Section -->
+      <div class="relative flex items-end justify-between gap-sm">
+        <!-- Circular Avatar (96px mobile, 136px desktop) overlapping bottom-left of banner -->
+        <div class="relative -mt-[48px] md:-mt-[68px] w-[96px] h-[96px] md:w-[136px] md:h-[136px] rounded-full bg-accent border-4 border-paper flex items-center justify-center shrink-0 select-none">
+          <span class="text-[36px] md:text-[48px] font-semibold text-on-accent tracking-tight leading-none">ก</span>
+          <!-- Blue Verified Star-Seal Badge -->
+          <span title="บัญชีที่ยืนยันแล้ว" class="absolute bottom-0 right-0 md:bottom-1 md:right-1 w-7 h-7 md:w-8 md:h-8 rounded-full bg-paper flex items-center justify-center">
+            <svg class="w-[22px] h-[22px] md:w-[26px] md:h-[26px]" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 1.5L14.6 3.7L18 3.5L18.9 6.8L21.8 8.6L20.8 11.9L22.3 15L19.8 17.3L19.6 20.7L16.3 21.3L14.2 24L11 22.7L7.8 24L5.7 21.3L2.4 20.7L2.2 17.3L-0.3 15L1.2 11.9L0.2 8.6L3.1 6.8L4 3.5L7.4 3.7L10 1.5L12 1.5Z" transform="translate(1,0) scale(0.92)" fill="#0369A1"></path>
+              <path d="M8.5 12.2L10.8 14.5L15.6 9.6" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+        </div>
+
+        <!-- Top-right Ghost Action Buttons -->
+        <div class="flex items-center gap-sm pb-sm">
+          <button type="button" class="inline-flex items-center gap-1 md:gap-1.5 h-8 md:h-9 px-2.5 md:px-3.5 rounded-lg border border-hairline bg-paper text-mono-sm md:text-label font-label text-secondary-text hover:bg-surface transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[15px] md:text-[17px] text-muted-text" aria-hidden="true">format_list_bulleted</span>
+            <span class="md:hidden">ประวัติ</span>
+            <span class="hidden md:inline">ดูประวัติการใช้งาน</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Name, Online Status Pill & Email -->
+      <div class="mt-md md:mt-lg">
+        <div class="flex items-center gap-2.5 md:gap-3 flex-wrap">
+          <h1 data-design-text-token="page-title" class="font-title text-page-title text-ink">
+            กฤตภาส วงศ์สุวรรณ
+          </h1>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-hairline bg-surface text-mono-sm font-label text-secondary-text">
+            <span class="w-2 h-2 rounded-full bg-success"></span>
+            <span>ออนไลน์</span>
+          </span>
+        </div>
+        <p data-design-text-token="body" class="mt-xs font-body text-body text-muted-text">krittapas@unyx.team</p>
+      </div>
+
+      <!-- Stats Row: 2x2 on mobile, 4 columns with dividers on desktop -->
+      <div class="mt-5 md:mt-lg py-md border-y border-hairline grid grid-cols-2 gap-y-md gap-x-md md:grid-cols-4 md:gap-x-0 md:divide-x divide-hairline">
+        <div class="md:pr-md">
+          <div data-design-text-token="helper" class="font-helper text-mono-sm text-muted-text">ID</div>
+          <div data-design-text-token="mono-md" class="mt-xs font-mono text-mono-md font-medium text-ink">UNYX-0419</div>
+        </div>
+        <div class="md:px-md">
+          <div data-design-text-token="helper" class="font-helper text-mono-sm text-muted-text">เข้าสู่ระบบครั้งแรก</div>
+          <div data-design-text-token="body-medium" class="mt-xs font-body text-body-medium text-ink">12 ม.ค. 2026</div>
+        </div>
+        <div class="md:px-md">
+          <div data-design-text-token="helper" class="font-helper text-mono-sm text-muted-text">เว็บไซต์ที่เข้าถึงได้</div>
+          <div data-design-text-token="mono-md" class="mt-xs font-mono text-mono-md font-medium text-ink">5</div>
+        </div>
+        <div class="md:pl-md">
+          <div data-design-text-token="helper" class="font-helper text-mono-sm text-muted-text">สถานะ</div>
+          <div data-design-text-token="body-medium" class="mt-xs font-body text-body-medium text-ink">ยืนยันตัวตนแล้ว</div>
+        </div>
+      </div>
+
+      <!-- Editable Form: label beside input on desktop, label above input on mobile -->
+      <form id="profileForm" class="divide-y divide-hairline">
+        <!-- Row 1: ชื่อ-นามสกุล -->
+        <div class="py-md md:py-5 flex flex-col md:flex-row md:items-center gap-sm md:gap-lg">
+          <label for="firstName" class="block md:w-[172px] shrink-0 font-label text-label md:text-body-medium text-secondary-text">
+            ชื่อ-นามสกุล
+          </label>
+          <div class="flex-1 min-w-0 grid grid-cols-1 md:grid-cols-2 gap-2.5 md:gap-3">
+            <input id="firstName" type="text" value="กฤตภาส" aria-label="ชื่อ" class="h-[44px] w-full rounded-lg bg-paper border border-input-underline px-3.5 text-body font-body text-ink placeholder:text-muted-text focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors duration-state-change ease-state-change">
+            <input id="lastName" type="text" value="วงศ์สุวรรณ" aria-label="นามสกุล" class="h-[44px] w-full rounded-lg bg-paper border border-input-underline px-3.5 text-body font-body text-ink placeholder:text-muted-text focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors duration-state-change ease-state-change">
+          </div>
+        </div>
+
+        <!-- Row 2: อีเมล -->
+        <div class="py-md md:py-5 flex flex-col md:flex-row md:items-start gap-sm md:gap-lg">
+          <label for="emailInput" class="block md:w-[172px] shrink-0 md:pt-2.5 font-label text-label md:text-body-medium text-secondary-text">
+            อีเมล
+          </label>
+          <div class="flex-1 min-w-0">
+            <div class="relative">
+              <span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-[18px] text-muted-text pointer-events-none" aria-hidden="true">
+                mail
+              </span>
+              <input id="emailInput" type="email" value="krittapas@unyx.team" class="h-[44px] w-full rounded-lg bg-paper border border-input-underline pl-10 pr-3.5 text-body font-body text-ink placeholder:text-muted-text focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors duration-state-change ease-state-change">
+            </div>
+            <div class="mt-sm inline-flex items-center gap-1.5 text-mono-sm font-medium tracking-wide text-accent">
+              <span class="material-symbols-outlined text-[15px]" aria-hidden="true">verified</span>
+              <span>ยืนยันแล้ว</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 3: ประเทศ -->
+        
+
+        <!-- Row 4: ชื่อผู้ใช้ -->
+        <div class="py-md md:py-5 flex flex-col md:flex-row md:items-center gap-sm md:gap-lg">
+          <label for="usernameInput" class="block md:w-[172px] shrink-0 font-label text-label md:text-body-medium text-secondary-text">
+            ชื่อผู้ใช้
+          </label>
+          <div class="flex-1 min-w-0 flex items-center h-[44px] rounded-lg bg-paper border border-input-underline overflow-hidden focus-within:border-accent focus-within:ring-1 focus-within:ring-accent transition-colors duration-state-change ease-state-change">
+            <span class="h-full px-3 md:px-3.5 flex items-center bg-surface border-r border-input-underline text-helper md:text-body font-body text-secondary-text select-none">
+              unyx.team/
+            </span>
+            <input id="usernameInput" type="text" value="krittapas" class="flex-1 min-w-0 h-full border-0 bg-transparent px-3 md:px-3.5 text-body font-body text-ink focus:outline-none focus:ring-0 focus-visible:ring-1 focus-visible:ring-accent">
+            <span class="pr-3 flex items-center text-accent" title="ชื่อผู้ใช้ที่ยืนยันแล้ว">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Footer Actions: save button full width on mobile, auto width on desktop -->
+        <div class="pt-5 md:pt-lg flex items-center justify-end gap-2.5 md:gap-3">
+          <button type="button" id="cancelBtn" class="h-[40px] px-md rounded-lg border border-hairline bg-paper text-body-medium font-label text-secondary-text hover:bg-surface transition-colors duration-state-change ease-state-change">
+            ยกเลิก
+          </button>
+          <button type="submit" id="saveBtn" class="flex-1 md:flex-none h-[40px] px-md rounded-lg bg-accent hover:bg-accent/90 text-body-medium font-label text-on-accent transition-colors duration-state-change ease-state-change disabled:opacity-45 disabled:cursor-not-allowed">
+            บันทึกการเปลี่ยนแปลง
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+</div>
+
+<div data-page="states-profile" class="app-page bg-paper text-ink font-body antialiased p-xl" hidden>
+<div class="max-w-[1056px] mx-auto space-y-lg">
+    <header class="pb-md border-b border-hairline flex items-baseline justify-between">
+      <div>
+        <h1 class="font-title text-page-title text-ink">Profile Components &amp; States</h1>
+        <p class="mt-xs font-helper text-helper text-muted-text">องค์ประกอบหลักและสถานะทั้งหมดของหน้าโปรไฟล์ U-NYX (ธีมสว่าง)</p>
+      </div>
+      <span class="font-mono text-mono-sm text-muted-text">PAPER #FFFFFF · SURFACE #F4F8FC · ACCENT #0369A1</span>
+    </header>
+
+    <div class="grid grid-cols-3 gap-5">
+      <!-- 1. Avatar with Verified Badge -->
+      <div class="p-5 rounded-xl border border-hairline bg-surface space-y-md">
+        <div class="font-mono text-mono-sm text-muted-text uppercase tracking-wider">01 · Avatar with Badge</div>
+        <div class="flex items-center gap-5">
+          <div class="relative w-[88px] h-[88px] rounded-full bg-accent border-4 border-paper flex items-center justify-center">
+            <span class="text-[32px] font-semibold text-on-accent">ก</span>
+            <span class="absolute bottom-0 right-0 w-7 h-7 rounded-full bg-paper flex items-center justify-center">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M12 1.5L14.6 3.7L18 3.5L18.9 6.8L21.8 8.6L20.8 11.9L22.3 15L19.8 17.3L19.6 20.7L16.3 21.3L14.2 24L11 22.7L7.8 24L5.7 21.3L2.4 20.7L2.2 17.3L-0.3 15L1.2 11.9L0.2 8.6L3.1 6.8L4 3.5L7.4 3.7L10 1.5L12 1.5Z" transform="translate(1,0) scale(0.92)" fill="#0369A1"></path>
+                <path d="M8.5 12.2L10.8 14.5L15.6 9.6" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+          </div>
+          <div class="text-mono-sm text-secondary-text space-y-1">
+            <div>วงกลมสีฟ้า <span class="font-mono">#0369A1</span></div>
+            <div>ขอบ <span class="font-mono">4px #FFFFFF</span></div>
+            <div>ตรา Verified <span class="font-mono">#0369A1</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Status Pill & Verified Line -->
+      <div class="p-5 rounded-xl border border-hairline bg-surface space-y-md">
+        <div class="font-mono text-mono-sm text-muted-text uppercase tracking-wider">02 · Status Pill &amp; Verified Line</div>
+        <div class="space-y-md">
+          <div class="flex items-center gap-3">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-hairline bg-paper text-mono-sm font-label text-secondary-text">
+              <span class="w-2 h-2 rounded-full bg-success"></span>
+              <span>ออนไลน์</span>
+            </span>
+            <span class="text-mono-sm text-muted-text">Status Pill</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="inline-flex items-center gap-1.5 text-mono-sm font-medium tracking-wide text-accent">
+              <span class="material-symbols-outlined text-[15px]" aria-hidden="true">verified</span>
+              <span>ยืนยันแล้ว</span>
+            </span>
+            <span class="text-mono-sm text-muted-text">Verified Line</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Stat Metric -->
+      <div class="p-5 rounded-xl border border-hairline bg-surface space-y-md">
+        <div class="font-mono text-mono-sm text-muted-text uppercase tracking-wider">03 · Stat Metric</div>
+        <div class="grid grid-cols-2 divide-x divide-hairline border-y border-hairline py-3 bg-paper px-3 rounded-lg">
+          <div class="pr-3">
+            <div class="text-mono-sm text-muted-text">ID</div>
+            <div class="mt-1 font-mono text-mono-md font-medium text-ink">UNYX-0419</div>
+          </div>
+          <div class="pl-3">
+            <div class="text-mono-sm text-muted-text">สถานะ</div>
+            <div class="mt-1 text-body-medium font-medium text-ink">ยืนยันตัวตนแล้ว</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Text Input (Default & Focus) -->
+      <div class="p-5 rounded-xl border border-hairline bg-surface space-y-3">
+        <div class="font-mono text-mono-sm text-muted-text uppercase tracking-wider">04 · Text Input (Default / Focus)</div>
+        <div class="space-y-2.5">
+          <input type="text" value="กฤตภาส" readonly class="h-[44px] w-full rounded-lg bg-paper border border-input-underline px-3.5 text-body text-ink">
+          <input type="text" value="กฤตภาส (Focus)" readonly class="h-[44px] w-full rounded-lg bg-paper border border-accent ring-1 ring-accent px-3.5 text-body text-ink">
+        </div>
+      </div>
+
+      <!-- 5. Split Input & Dropdown -->
+      <div class="p-5 rounded-xl border border-hairline bg-surface space-y-3">
+        <div class="font-mono text-mono-sm text-muted-text uppercase tracking-wider">05 · Split Input &amp; Dropdown</div>
+        <div class="space-y-2.5">
+          <div class="flex items-center h-[44px] rounded-lg bg-paper border border-input-underline overflow-hidden">
+            <span class="h-full px-3 flex items-center bg-surface border-r border-input-underline text-helper text-secondary-text">unyx.team/</span>
+            <span class="flex-1 px-3 text-body text-ink">krittapas</span>
+            <span class="pr-3 text-accent"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified</span></span>
+          </div>
+          
+        </div>
+      </div>
+
+      <!-- 6. Buttons (Ghost, Primary Accent, Disabled) -->
+      <div class="p-5 rounded-xl border border-hairline bg-surface space-y-3">
+        <div class="font-mono text-mono-sm text-muted-text uppercase tracking-wider">06 · Buttons &amp; States</div>
+        <div class="flex flex-wrap gap-2.5">
+          
+          <button type="button" class="h-9 px-3.5 rounded-lg border border-hairline bg-paper text-label font-label text-secondary-text">
+            ยกเลิก
+          </button>
+          <button type="button" class="h-9 px-3.5 rounded-lg bg-accent text-label font-label text-on-accent">
+            บันทึกการเปลี่ยนแปลง
+          </button>
+          <button type="button" disabled class="h-9 px-3.5 rounded-lg bg-accent text-label font-label text-on-accent opacity-45 cursor-not-allowed">
+            บันทึก (Disabled)
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div data-page="states-signin" class="app-page bg-paper text-ink font-body antialiased p-xl" hidden>
+<div class="flex flex-col gap-xl">
+    <div class="pb-md border-b-2 border-ink flex items-baseline justify-between gap-md">
+      <h1 class="font-title text-page-title text-ink">Sign In States</h1>
+      <span class="font-mono text-mono-sm text-muted-text">DEFAULT · FOCUSED · ERROR · INFO · POST-REGISTRATION SUCCESS</span>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-xl items-start">
+      <!-- 1. Default -->
+      <div class="flex flex-col gap-md">
+        <span class="font-mono text-mono-sm text-muted-text border-b border-hairline pb-xs">01 / DEFAULT</span>
+        <div class="flex flex-col gap-md">
+          <div class="flex flex-col gap-xs">
+            <span class="font-label text-label text-muted-text">รหัสประจำตัว (ID)</span>
+            <div class="border-b border-input-underline py-sm font-mono text-mono-md text-muted-text">UNYX-0419</div>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label text-muted-text">รหัสผ่าน</span>
+              <span class="font-helper text-helper text-secondary-text underline decoration-input-underline underline-offset-4">ลืมรหัสผ่าน?</span>
+            </div>
+            <div class="border-b border-input-underline py-sm font-body text-body text-muted-text">••••••••</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Focused Field -->
+      <div class="flex flex-col gap-md">
+        <span class="font-mono text-mono-sm text-muted-text border-b border-hairline pb-xs">02 / FOCUSED FIELD</span>
+        <div class="flex flex-col gap-md">
+          <div class="flex flex-col gap-xs">
+            <span class="font-label text-label text-ink">รหัสประจำตัว (ID)</span>
+            <div class="border-b-2 border-ink py-sm font-mono text-mono-md text-ink">UNYX-0419|</div>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label text-muted-text">รหัสผ่าน</span>
+              <span class="font-helper text-helper text-secondary-text underline decoration-input-underline underline-offset-4">ลืมรหัสผ่าน?</span>
+            </div>
+            <div class="border-b border-input-underline py-sm font-body text-body text-muted-text">••••••••</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Error Message -->
+      <div class="flex flex-col gap-md">
+        <span class="font-mono text-mono-sm text-error border-b border-hairline pb-xs">03 / ERROR</span>
+        <div class="border-l-[3px] border-error bg-error-surface px-md py-sm rounded flex items-start gap-sm">
+          <span class="material-symbols-outlined text-[18px] text-error shrink-0 mt-[1px]" aria-hidden="true">error</span>
+          <span class="font-helper text-helper text-error">รหัสประจำตัวหรือรหัสผ่านไม่ถูกต้อง กรุณาตรวจสอบอีกครั้ง</span>
+        </div>
+      </div>
+
+      <!-- 4. Info Message -->
+      <div class="flex flex-col gap-md">
+        <span class="font-mono text-mono-sm text-success border-b border-hairline pb-xs">04 / INFO</span>
+        <div class="border-l-[3px] border-success bg-success-surface px-md py-sm rounded flex items-start gap-sm">
+          <span class="material-symbols-outlined text-[18px] text-success shrink-0 mt-[1px]" aria-hidden="true">info</span>
+          <span class="font-helper text-helper text-success">กรุณาติดต่อผู้ดูแลระบบ U-NYX เพื่อรีเซ็ตรหัสผ่านของคุณ</span>
+        </div>
+      </div>
+
+      <!-- 5. Success After Registration -->
+      <div class="flex flex-col gap-md">
+        <span class="font-mono text-mono-sm text-success border-b border-hairline pb-xs">05 / REGISTERED</span>
+        <div class="border-l-[3px] border-success bg-success-surface px-md py-sm rounded flex items-start gap-sm">
+          <span class="material-symbols-outlined text-[18px] text-success shrink-0 mt-[1px]" aria-hidden="true">check_circle</span>
+          <span class="font-helper text-helper text-success">ตั้งค่าบัญชีเสร็จสมบูรณ์ คุณสามารถเข้าสู่ระบบได้แล้ว</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+  <script>
+    (function () {
+      const form = document.getElementById('profileForm');
+      const saveBtn = document.getElementById('saveBtn');
+      const cancelBtn = document.getElementById('cancelBtn');
+      const inputs = form.querySelectorAll('input, select');
+      const initial = Array.from(inputs).map((el) => el.value);
+
+      cancelBtn.addEventListener('click', () => {
+        inputs.forEach((el, i) => {
+          el.value = initial[i];
+        });
+      });
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        saveBtn.textContent = 'บันทึกแล้ว';
+        setTimeout(() => {
+          saveBtn.textContent = 'บันทึกการเปลี่ยนแปลง';
+        }, 1600);
+      });
+    })();
+  </script>
+<script>
+    (function () {
+      const root = document.querySelector('[data-page="login"]');
+      const copy = {
+        th: {
+          heading: 'เข้าสู่ระบบ U-NYX',
+          subtitle: 'พอร์ทัลสำหรับสมาชิกและผู้ร่วมพัฒนาในเครือสตูดิโอ',
+          remember: 'จดจำการเข้าสู่ระบบ',
+          google: 'ดำเนินการต่อด้วย Google',
+          errorMsg: 'เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง'
+        },
+        en: {
+          heading: 'Sign in to U-NYX',
+          subtitle: 'Portal for studio members and collaborating developers.',
+          remember: 'Keep me signed in',
+          google: 'Continue with Google',
+          errorMsg: 'Something went wrong. Please try again.'
+        }
+      };
+      const errorCodes = {
+        th: {
+          'auth/unauthorized-domain': 'โดเมนนี้ยังไม่ได้รับอนุญาตใน Firebase (Authentication → Settings → Authorized domains)',
+          'auth/operation-not-allowed': 'ยังไม่ได้เปิดใช้งาน Google sign-in ใน Firebase',
+          'auth/network-request-failed': 'เชื่อมต่อเครือข่ายไม่ได้ กรุณาลองใหม่',
+          'auth/account-exists-with-different-credential': 'อีเมลนี้ลงทะเบียนด้วยวิธีอื่นไว้แล้ว'
+        },
+        en: {
+          'auth/unauthorized-domain': 'This domain is not authorized in Firebase (Authentication → Settings → Authorized domains).',
+          'auth/operation-not-allowed': 'Google sign-in is not enabled in Firebase.',
+          'auth/network-request-failed': 'Network error. Please try again.',
+          'auth/account-exists-with-different-credential': 'This email is already registered with another sign-in method.'
+        }
+      };
+
+      let lang = 'th';
+      const banner = root.querySelector('#status-banner');
+      const themeToggle = root.querySelector('#theme-toggle');
+      const themeIcon = root.querySelector('#theme-icon');
+      const rememberEl = root.querySelector('#remember-me');
+      const googleBtn = root.querySelector('#google-login');
+
+      try {
+        if (localStorage.getItem('unyx-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+          themeIcon.textContent = 'light_mode';
+        }
+      } catch (e) {}
+
+      themeToggle.addEventListener('click', () => {
+        const isDark = document.documentElement.classList.toggle('dark');
+        themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+        try { localStorage.setItem('unyx-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      });
+
+      function showMsg(text) {
+        const color = 'text-error dark:text-dark-error';
+        banner.className = 'border-l-[3px] border-error dark:border-dark-error bg-error-surface dark:bg-dark-error-surface px-md py-sm rounded flex items-start gap-sm';
+        banner.innerHTML = `<span class="material-symbols-outlined text-[18px] ${color} shrink-0 mt-[1px]" aria-hidden="true">error</span><span data-design-text-token="helper" class="font-helper text-helper ${color}">${text}</span>`;
+      }
+
+      function setLang(next) {
+        lang = next;
+        document.documentElement.lang = next;
+        root.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          if (copy[lang][key]) el.textContent = copy[lang][key];
+        });
+        root.querySelectorAll('[data-lang-btn]').forEach((btn) => {
+          const isActive = btn.getAttribute('data-lang-btn') === lang;
+          btn.className = isActive
+            ? 'text-ink dark:text-dark-ink underline underline-offset-4 transition-colors duration-state-change ease-state-change'
+            : 'text-muted-text dark:text-dark-muted-text hover:text-ink dark:hover:text-dark-ink transition-colors duration-state-change ease-state-change';
+        });
+      }
+
+      root.querySelectorAll('[data-lang-btn]').forEach((btn) => {
+        btn.addEventListener('click', () => setLang(btn.getAttribute('data-lang-btn')));
+      });
+
+      googleBtn.addEventListener('click', async () => {
+        const A = window.unyxAuth;
+        if (!A) {
+          showMsg(errorCodes[lang]['auth/network-request-failed']);
+          return;
+        }
+        const provider = new A.GoogleAuthProvider();
+        provider.setCustomParameters({ prompt: 'select_account' });
+        googleBtn.disabled = true;
+        try {
+          await A.setPersistence(A.auth, rememberEl.checked ? A.browserLocalPersistence : A.browserSessionPersistence);
+          await A.signInWithPopup(A.auth, provider);
+        } catch (err) {
+          if (err.code === 'auth/popup-blocked' || err.code === 'auth/operation-not-supported-in-this-environment') {
+            await A.signInWithRedirect(A.auth, provider);
+            return;
+          }
+          if (err.code === 'auth/popup-closed-by-user' || err.code === 'auth/cancelled-popup-request') return;
+          showMsg(errorCodes[lang][err.code] || copy[lang].errorMsg);
+        } finally {
+          googleBtn.disabled = false;
+        }
+      });
+    })();
+  </script>
+<script>
+    (function () {
+      const root = document.querySelector('[data-page="setup"]');
+      const copy = {
+        th: {
+          googleSuccess: 'เชื่อมต่อบัญชี Google สำเร็จ',
+          heading: 'ตั้งค่าบัญชี U-NYX',
+          subtitle: 'บันทึกข้อมูลและตั้งรหัสผ่านสำหรับใช้งานพอร์ทัล',
+          assignedLabel: 'รหัสประจำตัวที่ได้รับ (ID)',
+          nameLabel: 'ชื่อ-นามสกุล',
+          newPwLabel: 'รหัสผ่านใหม่',
+          confirmPwLabel: 'ยืนยันรหัสผ่านใหม่',
+          submit: 'บันทึกการตั้งค่า',
+          back: 'กลับไปหน้าเข้าสู่ระบบ'
+        },
+        en: {
+          googleSuccess: 'Google account connected',
+          heading: 'Set up your U-NYX account',
+          subtitle: 'Confirm your name and create a portal password.',
+          assignedLabel: 'Assigned Studio ID',
+          nameLabel: 'Full name',
+          newPwLabel: 'New password',
+          confirmPwLabel: 'Confirm password',
+          submit: 'Complete setup',
+          back: 'Back to sign in'
+        }
+      };
+
+      const themeToggle = root.querySelector('#theme-toggle-setup');
+      const themeIcon = root.querySelector('#theme-icon-setup');
+
+      try {
+        if (localStorage.getItem('unyx-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+          themeIcon.textContent = 'light_mode';
+        }
+      } catch (e) {}
+
+      themeToggle.addEventListener('click', () => {
+        const isDark = document.documentElement.classList.toggle('dark');
+        themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+        try { localStorage.setItem('unyx-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      });
+
+      function setLang(next) {
+        document.documentElement.lang = next;
+        root.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          if (copy[next][key]) el.textContent = copy[next][key];
+        });
+        root.querySelectorAll('[data-lang-btn]').forEach((btn) => {
+          const isActive = btn.getAttribute('data-lang-btn') === next;
+          btn.className = isActive
+            ? 'text-ink dark:text-dark-ink underline underline-offset-4 transition-colors duration-state-change ease-state-change'
+            : 'text-muted-text dark:text-dark-muted-text hover:text-ink dark:hover:text-dark-ink transition-colors duration-state-change ease-state-change';
+        });
+      }
+
+      root.querySelectorAll('[data-lang-btn]').forEach((btn) => {
+        btn.addEventListener('click', () => setLang(btn.getAttribute('data-lang-btn')));
+      });
+
+      const copyBtn = root.querySelector('#copy-id-btn');
+      const copyIcon = root.querySelector('#copy-icon');
+      copyBtn.addEventListener('click', () => {
+        copyIcon.textContent = 'check';
+        setTimeout(() => { copyIcon.textContent = 'content_copy'; }, 1500);
+      });
+    })();
+  </script>
+<script>
+    (function () {
+      const root = document.querySelector('[data-page="home"]');
+      const themeToggle = root.querySelector('#theme-toggle-home');
+      const themeIcon = root.querySelector('#theme-icon-home');
+      try {
+        if (localStorage.getItem('unyx-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+          themeIcon.textContent = 'light_mode';
+        }
+      } catch (e) {}
+      themeToggle.addEventListener('click', () => {
+        const isDark = document.documentElement.classList.toggle('dark');
+        themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+        try { localStorage.setItem('unyx-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      });
+      root.querySelector('#logout-btn').addEventListener('click', () => { if (window.unyxAuth) window.unyxAuth.signOut(window.unyxAuth.auth); location.hash = 'login'; });
+    })();</script>
+  <script>
+    (function () {
+      const pages = ['profile', 'login', 'setup', 'home', 'states-profile', 'states-signin'];
+      window.unyxRouteReady = false;
+      window.unyxUser = null;
+      function route() {
+        if (!window.unyxRouteReady) return;
+        const key = location.hash.slice(1) || 'login';
+        if (!pages.includes(key)) return;
+        if (key !== 'login' && !window.unyxUser) { location.hash = 'login'; return; }
+        document.querySelectorAll('[data-page]').forEach((el) => {
+          el.hidden = el.dataset.page !== key;
+        });
+        window.scrollTo(0, 0);
+      }
+      window.unyxRoute = route;
+      window.addEventListener('hashchange', route);
+      setTimeout(() => { window.unyxRouteReady = true; route(); }, 4000);
+    })();
+  </script>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+    import {
+      getAuth,
+      GoogleAuthProvider,
+      signInWithPopup,
+      signInWithRedirect,
+      onAuthStateChanged,
+      signOut,
+      setPersistence,
+      browserLocalPersistence,
+      browserSessionPersistence
+    } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyCLhvHij49dsfmmdKFOB4tYMxC1F4r7oxs",
+      authDomain: "fen-board.firebaseapp.com",
+      databaseURL: "https://fen-board-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "fen-board",
+      storageBucket: "fen-board.firebasestorage.app",
+      messagingSenderId: "1002777913125",
+      appId: "1:1002777913125:web:9e32ce19faa76e3bf21ccc",
+      measurementId: "G-EMY1BC93LD"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    window.unyxAuth = {
+      auth,
+      GoogleAuthProvider,
+      signInWithPopup,
+      signInWithRedirect,
+      signOut,
+      setPersistence,
+      browserLocalPersistence,
+      browserSessionPersistence
+    };
+
+    onAuthStateChanged(auth, (user) => {
+      window.unyxUser = user;
+      window.unyxRouteReady = true;
+      if (user && (location.hash === '' || location.hash === '#login')) {
+        const next = window.unyxNext || 'home';
+        window.unyxNext = null;
+        location.hash = next;
+      }
+      if (window.unyxRoute) window.unyxRoute();
+    });
+  </script>
+
+</body></html>
