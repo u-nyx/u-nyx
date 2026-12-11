@@ -77,8 +77,8 @@
       <form id="signin-form" class="flex flex-col gap-lg" novalidate>
         <!-- ID field (monospace) -->
         <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs w-full">
-          <span data-design-text-token="label" data-i18n="idLabel" class="font-label text-label text-muted-text dark:text-dark-muted-text">อีเมล</span>
-          <input id="studio-id" type="email" placeholder="name@example.com" autocomplete="email" class="w-full bg-transparent border-0 border-b border-input-underline dark:border-dark-input-underline px-0 py-sm font-mono text-mono-md text-ink dark:text-dark-ink placeholder:text-muted-text/60 dark:placeholder:text-dark-muted-text/60 focus:ring-0 focus:border-ink dark:focus:border-dark-ink transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label" data-i18n="idLabel" class="font-label text-label text-muted-text dark:text-dark-muted-text">อีเมลหรือ ID</span>
+          <input id="studio-id" type="text" placeholder="name@example.com หรือ 123456" autocomplete="username" class="w-full bg-transparent border-0 border-b border-input-underline dark:border-dark-input-underline px-0 py-sm font-mono text-mono-md text-ink dark:text-dark-ink placeholder:text-muted-text/60 dark:placeholder:text-dark-muted-text/60 focus:ring-0 focus:border-ink dark:focus:border-dark-ink transition-colors duration-state-change ease-state-change">
         </label>
 
         <!-- Password field with aligned forgot-password link -->
@@ -166,7 +166,7 @@
       <div data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-xs w-full pb-sm border-b border-hairline dark:border-dark-hairline">
         <span data-design-text-token="label" data-i18n="assignedLabel" class="font-label text-label text-muted-text dark:text-dark-muted-text">รหัสประจำตัวที่ได้รับ (ID)</span>
         <div class="flex items-center justify-between gap-sm">
-          <span id="assigned-id" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-accent dark:text-dark-accent">UNYX-0419</span>
+          <span id="assigned-id" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-accent dark:text-dark-accent"></span>
           <button id="copy-id-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="คัดลอกรหัสประจำตัว" class="w-8 h-8 inline-flex items-center justify-center rounded border border-hairline dark:border-dark-hairline bg-surface dark:bg-dark-surface text-secondary-text dark:text-dark-secondary-text transition-colors duration-state-change ease-state-change hover:border-ink dark:hover:border-dark-ink hover:text-ink dark:hover:text-dark-ink">
             <span id="copy-icon" class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
           </button>
@@ -182,18 +182,20 @@
 
         <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-xs w-full">
           <span data-design-text-token="label" data-i18n="newPwLabel" class="font-label text-label text-muted-text dark:text-dark-muted-text">รหัสผ่านใหม่</span>
-          <input type="password" placeholder="••••••••" autocomplete="new-password" class="w-full bg-transparent border-0 border-b border-input-underline dark:border-dark-input-underline px-0 py-sm font-body text-body text-ink dark:text-dark-ink placeholder:text-muted-text/60 dark:placeholder:text-dark-muted-text/60 focus:ring-0 focus:border-ink dark:focus:border-dark-ink transition-colors duration-state-change ease-state-change">
+          <input id="setupPw1" type="password" placeholder="••••••••" autocomplete="new-password" class="w-full bg-transparent border-0 border-b border-input-underline dark:border-dark-input-underline px-0 py-sm font-body text-body text-ink dark:text-dark-ink placeholder:text-muted-text/60 dark:placeholder:text-dark-muted-text/60 focus:ring-0 focus:border-ink dark:focus:border-dark-ink transition-colors duration-state-change ease-state-change">
         </label>
 
         <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-xs w-full">
           <span data-design-text-token="label" data-i18n="confirmPwLabel" class="font-label text-label text-muted-text dark:text-dark-muted-text">ยืนยันรหัสผ่านใหม่</span>
-          <input type="password" placeholder="••••••••" autocomplete="new-password" class="w-full bg-transparent border-0 border-b border-input-underline dark:border-dark-input-underline px-0 py-sm font-body text-body text-ink dark:text-dark-ink placeholder:text-muted-text/60 dark:placeholder:text-dark-muted-text/60 focus:ring-0 focus:border-ink dark:focus:border-dark-ink transition-colors duration-state-change ease-state-change">
+          <input id="setupPw2" type="password" placeholder="••••••••" autocomplete="new-password" class="w-full bg-transparent border-0 border-b border-input-underline dark:border-dark-input-underline px-0 py-sm font-body text-body text-ink dark:text-dark-ink placeholder:text-muted-text/60 dark:placeholder:text-dark-muted-text/60 focus:ring-0 focus:border-ink dark:focus:border-dark-ink transition-colors duration-state-change ease-state-change">
         </label>
 
         <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full h-11 px-md bg-ink dark:bg-dark-ink text-on-ink dark:text-dark-on-ink rounded font-label text-label transition-colors duration-state-change ease-state-change hover:bg-secondary-text dark:hover:bg-dark-secondary-text focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent dark:focus-visible:outline-dark-accent">
           <span data-design-text-token="label" data-i18n="submit">บันทึกการตั้งค่า</span>
         </button>
       </form>
+
+      <p id="setupMsg" class="font-helper text-helper text-error dark:text-dark-error" role="alert"></p>
 
       <!-- Back link with left arrow -->
       <div>
@@ -764,7 +766,7 @@
 
         $('profileName').textContent = name || (user ? '-' : '');
         $('profileEmail').textContent = user ? (user.email || '') : '';
-        $('profileId').textContent = user ? user.uid.slice(0, 8).toUpperCase() : '';
+        $('profileId').textContent = user ? ((window.unyxAccount && window.unyxAccount.id) || '-') : '';
         $('profileFirstLogin').textContent = user ? fmtDate(user.metadata && user.metadata.creationTime) : '';
         $('profileStatus').textContent = user
           ? (user.emailVerified ? 'ยืนยันตัวตนแล้ว' : 'ยังไม่ยืนยันตัวตน')
@@ -814,7 +816,7 @@
         th: {
           heading: 'เข้าสู่ระบบ U-NYX',
           subtitle: 'พอร์ทัลสำหรับสมาชิกและผู้ร่วมพัฒนาในเครือสตูดิโอ',
-          idLabel: 'อีเมล',
+          idLabel: 'อีเมลหรือ ID',
           pwLabel: 'รหัสผ่าน',
           forgot: 'ลืมรหัสผ่าน?',
           remember: 'จดจำการเข้าสู่ระบบ',
@@ -830,7 +832,7 @@
         en: {
           heading: 'Sign in to U-NYX',
           subtitle: 'Portal for studio members and collaborating developers.',
-          idLabel: 'Email',
+          idLabel: 'Email or ID',
           pwLabel: 'Password',
           forgot: 'Forgot password?',
           remember: 'Keep me signed in',
@@ -846,6 +848,7 @@
       };
       const errorCodes = {
         th: {
+          'unyx/id-not-found': 'ไม่พบ ID นี้ในระบบ',
           'auth/invalid-credential': 'อีเมลหรือรหัสผ่านไม่ถูกต้อง',
           'auth/wrong-password': 'อีเมลหรือรหัสผ่านไม่ถูกต้อง',
           'auth/user-not-found': 'อีเมลหรือรหัสผ่านไม่ถูกต้อง',
@@ -859,6 +862,7 @@
           'auth/account-exists-with-different-credential': 'อีเมลนี้ลงทะเบียนด้วยวิธีอื่นไว้แล้ว'
         },
         en: {
+          'unyx/id-not-found': 'No account found for this ID.',
           'auth/invalid-credential': 'Invalid email or password.',
           'auth/wrong-password': 'Invalid email or password.',
           'auth/user-not-found': 'Invalid email or password.',
@@ -953,20 +957,25 @@
         e.preventDefault();
         const A = window.unyxAuth;
         if (!A) return showMsg('error', errorCodes[lang]['auth/network-request-failed']);
-        const email = idInput.value.trim();
+        let email = idInput.value.trim();
+        if (/^\d{6}$/.test(email)) {
+          email = await window.unyxLookupEmail(email);
+          if (!email) {
+            submitBtn.disabled = false;
+            showMsg('error', errorCodes[lang]['unyx/id-not-found']);
+            return;
+          }
+        }
         const pw = pwInput.value;
         submitBtn.disabled = true;
         try {
           await A.setPersistence(A.auth, rememberEl.checked ? A.browserLocalPersistence : A.browserSessionPersistence);
           if (mode === 'signup') {
-            sessionStorage.setItem('unyx-next', 'setup');
             await A.createUserWithEmailAndPassword(A.auth, email, pw);
           } else {
-            sessionStorage.setItem('unyx-next', 'home');
             await A.signInWithEmailAndPassword(A.auth, email, pw);
           }
         } catch (err) {
-          sessionStorage.removeItem('unyx-next');
           showMsg('error', errorCodes[lang][err.code] || copy[lang].errorMsg);
         } finally {
           submitBtn.disabled = false;
@@ -980,7 +989,6 @@
         const provider = new A.GoogleAuthProvider();
         provider.setCustomParameters({ prompt: 'select_account' });
         googleBtn.disabled = true;
-        sessionStorage.setItem('unyx-next', 'setup');
         try {
           await A.setPersistence(A.auth, rememberEl.checked ? A.browserLocalPersistence : A.browserSessionPersistence);
           await A.signInWithPopup(A.auth, provider);
@@ -989,7 +997,6 @@
             await A.signInWithRedirect(A.auth, provider);
             return;
           }
-          sessionStorage.removeItem('unyx-next');
           if (err.code === 'auth/popup-closed-by-user' || err.code === 'auth/cancelled-popup-request') return;
           showMsg('error', errorCodes[lang][err.code] || copy[lang].errorMsg);
         } finally {
@@ -1062,9 +1069,27 @@
         btn.addEventListener('click', () => setLang(btn.getAttribute('data-lang-btn')));
       });
 
-      root.querySelector('form').addEventListener('submit', (e) => {
+      const setupForm = root.querySelector('form');
+      const setupSubmit = setupForm.querySelector('button[type="submit"]');
+      const setupMsg = root.querySelector('#setupMsg');
+      setupForm.addEventListener('submit', async (e) => {
         e.preventDefault();
-        location.hash = 'home';
+        setupMsg.textContent = '';
+        const pw1 = root.querySelector('#setupPw1').value;
+        const pw2 = root.querySelector('#setupPw2').value;
+        if (!pw1) return setupMsg.textContent = 'กรุณาตั้งรหัสผ่าน (ใช้สำหรับเข้าสู่ระบบด้วย ID)';
+        if (pw1.length < 6) return setupMsg.textContent = 'รหัสผ่านต้องมีอย่างน้อย 6 ตัวอักษร';
+        if (pw1 !== pw2) return setupMsg.textContent = 'รหัสผ่านยืนยันไม่ตรงกัน';
+        if (!window.unyxFinishSetup) return setupMsg.textContent = 'ยังเชื่อมต่อระบบไม่ได้ กรุณาลองใหม่';
+        setupSubmit.disabled = true;
+        try {
+          await window.unyxFinishSetup(pw1);
+          location.hash = 'home';
+        } catch (err) {
+          setupMsg.textContent = 'บันทึกไม่สำเร็จ: ' + (err.message || err.code || 'ไม่ทราบสาเหตุ');
+        } finally {
+          setupSubmit.disabled = false;
+        }
       });
       const copyBtn = root.querySelector('#copy-id-btn');
       const copyIcon = root.querySelector('#copy-icon');
@@ -1144,17 +1169,21 @@
     import {
       getAuth,
       GoogleAuthProvider,
+      EmailAuthProvider,
       signInWithPopup,
       signInWithRedirect,
+      signInWithEmailAndPassword,
+      createUserWithEmailAndPassword,
+      linkWithCredential,
+      updatePassword,
       onAuthStateChanged,
       signOut,
       updateProfile,
-      signInWithEmailAndPassword,
-      createUserWithEmailAndPassword,
       setPersistence,
       browserLocalPersistence,
       browserSessionPersistence
     } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+    import { getFirestore, doc, getDoc, setDoc, runTransaction } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
     const firebaseConfig = {
       apiKey: "AIzaSyCLhvHij49dsfmmdKFOB4tYMxC1F4r7oxs",
@@ -1169,6 +1198,8 @@
 
     const app = initializeApp(firebaseConfig);
     const auth = getAuth(app);
+    const db = getFirestore(app);
+
     window.unyxAuth = {
       auth,
       GoogleAuthProvider,
@@ -1183,14 +1214,78 @@
       browserSessionPersistence
     };
 
-    onAuthStateChanged(auth, (user) => {
+    const randomId = () => String(100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000));
+
+    // โหลดบัญชีจาก Firestore ถ้ายังไม่มีจะสร้าง ID 6 หลักให้อัตโนมัติ
+    async function ensureAccount(user) {
+      const userRef = doc(db, "users", user.uid);
+      const snap = await getDoc(userRef);
+      if (snap.exists()) {
+        return { id: snap.data().id, email: snap.data().email || "", setupDone: !!snap.data().setupDone };
+      }
+      const email = (user.email || "").toLowerCase();
+      let id = null;
+      await runTransaction(db, async (tx) => {
+        for (let attempt = 0; attempt < 20; attempt++) {
+          const candidate = randomId();
+          const idRef = doc(db, "ids", candidate);
+          const idSnap = await tx.get(idRef);
+          if (!idSnap.exists()) {
+            tx.set(idRef, { uid: user.uid, email });
+            tx.set(userRef, { id: candidate, email, name: user.displayName || "", setupDone: false });
+            id = candidate;
+            return;
+          }
+        }
+        throw new Error("สร้าง ID ไม่สำเร็จ กรุณาลองใหม่");
+      });
+      return { id, email, setupDone: false };
+    }
+
+    // ค้นหาอีเมลจาก ID 6 หลัก (ใช้ตอนเข้าสู่ระบบด้วย ID)
+    window.unyxLookupEmail = async (id) => {
+      try {
+        const snap = await getDoc(doc(db, "ids", id));
+        return snap.exists() ? snap.data().email : null;
+      } catch (err) {
+        console.warn("ค้นหา ID ไม่สำเร็จ:", err);
+        return null;
+      }
+    };
+
+    // บันทึกการตั้งค่า: ตั้งรหัสผ่านให้เข้าด้วย ID ได้ และทำเครื่องหมายว่าตั้งค่าแล้ว
+    window.unyxFinishSetup = async (password) => {
+      const user = auth.currentUser;
+      if (!user) throw new Error("ยังไม่ได้เข้าสู่ระบบ");
+      const hasPassword = user.providerData.some((p) => p.providerId === "password");
+      if (hasPassword) {
+        await updatePassword(user, password);
+      } else {
+        await linkWithCredential(user, EmailAuthProvider.credential(user.email, password));
+      }
+      await setDoc(doc(db, "users", user.uid), { setupDone: true }, { merge: true });
+      window.unyxAccount = { ...(window.unyxAccount || {}), setupDone: true };
+    };
+
+    onAuthStateChanged(auth, async (user) => {
       window.unyxUser = user;
       window.unyxRouteReady = true;
-      if (window.unyxRenderProfile) window.unyxRenderProfile(user);
-      if (user && (location.hash === '' || location.hash === '#login')) {
-        const next = sessionStorage.getItem('unyx-next') || 'home';
-        sessionStorage.removeItem('unyx-next');
-        location.hash = next;
+      if (user) {
+        try {
+          window.unyxAccount = await ensureAccount(user);
+        } catch (err) {
+          console.warn("โหลดบัญชีไม่สำเร็จ:", err);
+          window.unyxAccount = null;
+        }
+        const idEl = document.getElementById("assigned-id");
+        if (idEl && window.unyxAccount && window.unyxAccount.id) idEl.textContent = window.unyxAccount.id;
+        if (window.unyxRenderProfile) window.unyxRenderProfile(user);
+        if (location.hash === "" || location.hash === "#login") {
+          // บัญชีที่เคยตั้งค่าแล้วไปหน้าหลักเลย บัญชีใหม่ไปหน้าตั้งค่าก่อน
+          location.hash = window.unyxAccount && window.unyxAccount.setupDone ? "home" : "setup";
+        }
+      } else {
+        window.unyxAccount = null;
       }
       if (window.unyxRoute) window.unyxRoute();
     });
