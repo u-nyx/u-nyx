@@ -177,7 +177,7 @@
       <form class="flex flex-col gap-lg" novalidate>
         <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs w-full">
           <span data-design-text-token="label" data-i18n="nameLabel" class="font-label text-label text-muted-text dark:text-dark-muted-text">ชื่อ-นามสกุล</span>
-          <input type="text" value="กฤตภาส วงศ์สุวรรณ" autocomplete="name" class="w-full bg-transparent border-0 border-b border-input-underline dark:border-dark-input-underline px-0 py-sm font-body text-body text-ink dark:text-dark-ink placeholder:text-muted-text/60 dark:placeholder:text-dark-muted-text/60 focus:ring-0 focus:border-ink dark:focus:border-dark-ink transition-colors duration-state-change ease-state-change">
+          <input id="setupName" type="text" value="" autocomplete="name" class="w-full bg-transparent border-0 border-b border-input-underline dark:border-dark-input-underline px-0 py-sm font-body text-body text-ink dark:text-dark-ink placeholder:text-muted-text/60 dark:placeholder:text-dark-muted-text/60 focus:ring-0 focus:border-ink dark:focus:border-dark-ink transition-colors duration-state-change ease-state-change">
         </label>
 
         <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-xs w-full">
@@ -770,6 +770,8 @@
           ? (user.emailVerified ? 'ยืนยันตัวตนแล้ว' : 'ยังไม่ยืนยันตัวตน')
           : '';
 
+        const setupName = $('setupName');
+        if (setupName) setupName.value = name;
         const homeName = $('homeName');
         const homeInitial = $('homeInitial');
         if (homeName) homeName.textContent = name || (user ? (user.email || '') : '');
