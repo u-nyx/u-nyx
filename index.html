@@ -217,7 +217,8 @@
     <!-- 56px Top Bar -->
     <header data-component-id="top-bar-shell" data-component-type="avatar" data-component-variant="initials" class="sticky top-0 z-20 w-full h-[56px] bg-paper/75 dark:bg-dark-paper/75 backdrop-blur-md border-b border-hairline/80 dark:border-dark-hairline/80 px-lg md:px-2xl flex items-center justify-between gap-sm shrink-0">
       <a href="#profile" class="flex items-center gap-sm min-w-0 group">
-        <div data-component-id="avatar-initials-sm" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="กฤตภาส วงศ์สุวรรณ" class="w-8 h-8 rounded-full bg-accent dark:bg-dark-accent text-on-accent dark:text-dark-on-accent flex items-center justify-center shrink-0">
+        <div data-component-id="avatar-initials-sm" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="บัญชีผู้ใช้" class="relative overflow-hidden w-8 h-8 rounded-full bg-accent dark:bg-dark-accent text-on-accent dark:text-dark-on-accent flex items-center justify-center shrink-0">
+          <img id="homeAvatarImg" alt="" class="hidden absolute inset-0 w-full h-full object-cover">
           <span id="homeInitial" data-design-text-token="label" class="font-label text-label text-on-accent dark:text-dark-on-accent">ก</span>
         </div>
         <span id="homeName" data-design-text-token="body-medium" class="font-body text-body-medium text-ink dark:text-dark-ink truncate group-hover:underline decoration-input-underline dark:decoration-dark-input-underline underline-offset-4"></span>
@@ -798,6 +799,18 @@
         const homeInitial = $('homeInitial');
         if (homeName) homeName.textContent = name || (user ? (user.email || '') : '');
         if (homeInitial) homeInitial.textContent = initial;
+        const homeImg = $('homeAvatarImg');
+        if (homeImg) {
+          if (user && user.photoURL) {
+            homeImg.src = user.photoURL;
+            homeImg.classList.remove('hidden');
+            if (homeInitial) homeInitial.classList.add('hidden');
+          } else {
+            homeImg.removeAttribute('src');
+            homeImg.classList.add('hidden');
+            if (homeInitial) homeInitial.classList.remove('hidden');
+          }
+        }
       };
 
       $('profileCloseBtn').addEventListener('click', () => { location.hash = 'home'; });
