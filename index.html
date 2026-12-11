@@ -409,7 +409,7 @@
     <!-- Top Banner (120px mobile, 160px desktop) -->
     <div class="relative h-[120px] md:h-[160px] w-full overflow-hidden">
       <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrGI--fcInYTTiCrHJmL1KpXrwdpQYwxsG8eZPv3pPVl1qL3PnCD9IMQCn1ppJzK7LENvDSiPW6GiREmfh4bqBIXULEI88nrS2qx8QxSjG2QjlStQCS2fFMqP8NNke_ZL6A9e75psblSJ6-Lm91OE8har9UrSwOaAJyRc4k4jS4_IL4rqLUfhYlZrJIV7O_GfdAibLaRi0VDyP5PrvsSEobwSmzAPsby4-Tfpqzhdp3SGuBX0SLzCQuyb1f_6lZu8" alt="Profile banner" class="w-full h-full object-cover">
-      <button type="button" aria-label="ปิดหน้าต่างโปรไฟล์" class="absolute top-3 right-3 md:top-md md:right-md w-8 h-8 rounded-lg flex items-center justify-center bg-paper/85 hover:bg-paper border border-hairline text-secondary-text transition-colors duration-state-change ease-state-change">
+      <button id="profileCloseBtn" type="button" aria-label="ปิดหน้าต่างโปรไฟล์" class="absolute top-3 right-3 md:top-md md:right-md w-8 h-8 rounded-lg flex items-center justify-center bg-paper/85 hover:bg-paper border border-hairline text-secondary-text transition-colors duration-state-change ease-state-change">
         <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
       </button>
     </div>
@@ -779,6 +779,8 @@
         if (homeName) homeName.textContent = name || (user ? (user.email || '') : '');
         if (homeInitial) homeInitial.textContent = initial;
       };
+
+      $('profileCloseBtn').addEventListener('click', () => { location.hash = 'home'; });
 
       cancelBtn.addEventListener('click', () => {
         firstEl.value = saved.first;
