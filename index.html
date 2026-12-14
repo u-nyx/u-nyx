@@ -258,9 +258,6 @@
     <!-- 56px Top Bar -->
     <header data-component-id="top-bar-shell" data-component-type="avatar" data-component-variant="initials" class="sticky top-0 z-20 w-full h-[56px] bg-paper/75 dark:bg-dark-paper/75 backdrop-blur-md border-b border-hairline/80 dark:border-dark-hairline/80 px-lg md:px-2xl flex items-center justify-end gap-sm shrink-0">
       <div class="flex items-center gap-sm md:gap-md shrink-0">
-        <button id="theme-toggle-home" type="button" aria-label="สลับโหมดมืด" class="w-7 h-7 inline-flex items-center justify-center rounded text-muted-text dark:text-dark-muted-text hover:text-ink dark:hover:text-dark-ink transition-colors duration-state-change ease-state-change">
-          <span id="theme-icon-home" class="material-symbols-outlined text-[16px]" aria-hidden="true">dark_mode</span>
-        </button>
         <div id="profileMenuWrap" class="relative min-w-0">
         <button id="profileMenuBtn" type="button" aria-haspopup="menu" aria-expanded="false" class="flex items-center gap-sm min-w-0 group rounded-lg px-1 py-1 hover:bg-surface dark:hover:bg-dark-surface transition-colors duration-state-change ease-state-change">
         <div data-component-id="avatar-initials-sm" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="บัญชีผู้ใช้" class="relative overflow-hidden w-8 h-8 rounded-full bg-accent dark:bg-dark-accent text-on-accent dark:text-dark-on-accent flex items-center justify-center shrink-0">
@@ -1278,19 +1275,11 @@
 <script>
     (function () {
       const root = document.querySelector('[data-page="home"]');
-      const themeToggle = root.querySelector('#theme-toggle-home');
-      const themeIcon = root.querySelector('#theme-icon-home');
-      try {
-        if (localStorage.getItem('unyx-theme') === 'dark') {
-          document.documentElement.classList.add('dark');
-          themeIcon.textContent = 'light_mode';
-        }
-      } catch (e) {}
-      themeToggle.addEventListener('click', () => {
+      // โหมดสว่าง/มืดสลับได้จากเมนูโปรไฟล์เท่านั้น
+      const toggleTheme = () => {
         const isDark = document.documentElement.classList.toggle('dark');
-        themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
         try { localStorage.setItem('unyx-theme', isDark ? 'dark' : 'light'); } catch (e) {}
-      });
+      };
       const menuWrap = root.querySelector('#profileMenuWrap');
       const menuBtn = root.querySelector('#profileMenuBtn');
       const menu = root.querySelector('#profileMenu');
@@ -1310,7 +1299,7 @@
       }
       document.addEventListener('click', (e) => { if (!menuWrap.contains(e.target)) setMenu(false); });
       document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
-      root.querySelector('[data-um="theme"]').addEventListener('click', () => { themeToggle.click(); });
+      root.querySelector('[data-um="theme"]').addEventListener('click', () => { toggleTheme(); });
       root.querySelector('#logout-btn').addEventListener('click', () => { if (window.unyxAuth) window.unyxAuth.signOut(window.unyxAuth.auth); location.hash = 'login'; });
     })();</script>
   <script>
