@@ -1778,13 +1778,13 @@
   <nav class="sim-topnav" aria-label="เมนูหลักของเว็บ">
     <div class="sim-topnav-inner">
       <div class="sim-topnav-left">
-        <a class="sim-topnav-brand" href="unyx-web.html#home">U-NYX</a>
-        <a class="sim-topnav-link" href="unyx-web.html#home">หน้าหลัก</a>
+        <a class="sim-topnav-brand" href="unyx-web.html#home" target="_top">U-NYX</a>
+        <a class="sim-topnav-link" href="unyx-web.html#home" target="_top">หน้าหลัก</a>
         <span class="sim-topnav-link is-current">CS:GO Simulator</span>
       </div>
       <div class="sim-topnav-right">
         <div id="sim-profile" class="sim-profile">
-          <a id="sim-guest" class="btn" href="unyx-web.html#login">เข้าสู่ระบบ</a>
+          <a id="sim-guest" class="btn" href="unyx-web.html#login" target="_top">เข้าสู่ระบบ</a>
           <div id="sim-user" class="hidden">
             <button id="sim-profile-btn" type="button" class="sim-profile-btn" aria-haspopup="menu" aria-expanded="false">
               <span class="sim-avatar"><img id="sim-avatar-img" alt="" class="hidden"><span id="sim-avatar-initial"></span></span>
@@ -1798,7 +1798,7 @@
                   <div id="sim-menu-email" class="sim-menu-email"></div>
                 </div>
               </div>
-              <a href="unyx-web.html#profile" role="menuitem" class="sim-menu-item"><span class="material-symbols-outlined" aria-hidden="true">person</span><span>โปรไฟล์</span></a>
+              <a href="unyx-web.html#profile" target="_top" role="menuitem" class="sim-menu-item"><span class="material-symbols-outlined" aria-hidden="true">person</span><span>โปรไฟล์</span></a>
               <button id="sim-theme-item" type="button" role="menuitem" class="sim-menu-item"><span class="material-symbols-outlined" aria-hidden="true">contrast</span><span>ธีม</span></button>
               <button id="sim-logout-btn" type="button" role="menuitem" class="sim-menu-item danger"><span class="material-symbols-outlined" aria-hidden="true">logout</span><span>ออกจากระบบ</span></button>
             </div>
@@ -5585,7 +5585,7 @@
       $("sim-logout-btn").addEventListener("click", async () => {
         setMenu(false);
         try { if (window.simSignOut) await window.simSignOut(); } catch (e) {}
-        location.href = "unyx-web.html#login";
+        (window.top || window).location.href = "unyx-web.html#login";
       });
 
       window.simUi = { setMenu, setDark };
