@@ -1324,15 +1324,12 @@
       const menuWrap = root.querySelector('#profileMenuWrap');
       const menuBtn = root.querySelector('#profileMenuBtn');
       const menu = root.querySelector('#profileMenu');
-      // กดโปรไฟล์แล้วเมนูจะค้างไว้ จนกว่าจะกดที่อื่นหรือกด Esc
-      let pinned = false;
       const setMenu = (open) => {
         menu.classList.toggle('hidden', !open);
         menuBtn.setAttribute('aria-expanded', String(open));
       };
       menuBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        pinned = true;
         setMenu(true);
       });
       // บนคอมพิวเตอร์ ชี้เมาส์ที่โปรไฟล์ให้เมนูเปิด (ถ้ายังไม่ได้กดค้างไว้)
@@ -1340,16 +1337,15 @@
       if (window.matchMedia('(hover: hover)').matches) {
         menuWrap.addEventListener('mouseenter', () => { clearTimeout(hideTimer); setMenu(true); });
         menuWrap.addEventListener('mouseleave', () => {
-          if (pinned) return;
           clearTimeout(hideTimer);
           hideTimer = setTimeout(() => setMenu(false), 350);
         });
       }
       document.addEventListener('click', (e) => {
-        if (!menuWrap.contains(e.target)) { pinned = false; setMenu(false); }
+        if (!menuWrap.contains(e.target)) setMenu(false);
       });
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') { pinned = false; setMenu(false); }
+        if (e.key === 'Escape') setMenu(false);
       });
       root.querySelector('[data-um="theme"]').addEventListener('click', () => { toggleTheme(); });
       root.querySelector('#logout-btn').addEventListener('click', () => { if (window.unyxAuth) window.unyxAuth.signOut(window.unyxAuth.auth); location.hash = 'login'; });
