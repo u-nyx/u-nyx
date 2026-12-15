@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CS2 Simulator</title>
+  <title>CS:GO / CS2 Simulator — อัปเกรดไอเทม เปิดกล่อง & คลังสกิน</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
@@ -1778,7 +1778,8 @@
   <nav class="sim-topnav" aria-label="เมนูหลักของเว็บ">
     <div class="sim-topnav-inner">
       <div class="sim-topnav-left">
-        <a class="sim-topnav-link" href="index.html#home">หน้าหลัก</a>
+        <a class="sim-topnav-brand" href="unyx-web.html#home">U-NYX</a>
+        <a class="sim-topnav-link" href="unyx-web.html#home">หน้าหลัก</a>
         <span class="sim-topnav-link is-current">CS:GO Simulator</span>
       </div>
       <div class="sim-topnav-right">
@@ -3321,6 +3322,17 @@
 
     // สลับข้อมูลตามบัญชีที่ล็อกอินอยู่ (uid) หรือ guest เมื่อไม่ได้ล็อกอิน
     function setStateOwner(uid) {
+      // โอนข้อมูลเดิม (ก่อนแยกบัญชี) เข้าบัญชีแรกที่ล็อกอิน ครั้งเดียวเท่านั้น
+      if (uid) {
+        try {
+          const accountKey = 'csgo_sim_state_v1:' + uid;
+          if (!localStorage.getItem('csgo_sim_migrated_to') && !localStorage.getItem(accountKey)) {
+            const legacy = localStorage.getItem('csgo_sim_state_v1:guest') || localStorage.getItem('csgo_sim_state_v1');
+            if (legacy) localStorage.setItem(accountKey, legacy);
+            localStorage.setItem('csgo_sim_migrated_to', uid);
+          }
+        } catch (_) {}
+      }
       STORAGE_KEY = uid ? 'csgo_sim_state_v1:' + uid : 'csgo_sim_state_v1:guest';
       state = loadInitialState();
       if (typeof state.unlockedCaseSlots !== 'number') state.unlockedCaseSlots = 1;
@@ -5569,6 +5581,13 @@
       document.addEventListener("click", (e) => { if (!$("sim-profile").contains(e.target)) setMenu(false); });
       document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
 
+      // ปุ่มออกจากระบบ: ทำงานได้เสมอ และออกจาก Firebase ถ้าโหลดได้
+      $("sim-logout-btn").addEventListener("click", async () => {
+        setMenu(false);
+        try { if (window.simSignOut) await window.simSignOut(); } catch (e) {}
+        location.href = "unyx-web.html#login";
+      });
+
       window.simUi = { setMenu, setDark };
     })();
   </script>
@@ -5635,6 +5654,8 @@
       $("sim-guest").classList.add("hidden");
       $("sim-user").classList.remove("hidden");
     }
+
+    window.simSignOut = () => signOut(auth);
 
     onAuthStateChanged(auth, (user) => {
       renderUser(user);
