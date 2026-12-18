@@ -84,6 +84,10 @@
     .signup-collapse > .signup-collapse-inner { min-height: 0; overflow: hidden; }
     .signup-collapse.is-open { grid-template-rows: 1fr; opacity: 1; transform: none; margin-bottom: 0; }
     @media (prefers-reduced-motion: reduce) { .signup-collapse { transition: none; } }
+    /* ---- entrance: home title, ticker and cards rise in after sign-in ---- */
+    @keyframes unyx-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    [data-page="home"]:not([hidden]) .rise-in { animation: unyx-rise 560ms cubic-bezier(0.2, 0.7, 0.2, 1) both; animation-delay: var(--d, 0ms); }
+    @media (prefers-reduced-motion: reduce) { [data-page="home"]:not([hidden]) .rise-in { animation: none; } }
   </style>
 </head>
 <body class="bg-paper text-ink font-body antialiased">
@@ -337,14 +341,14 @@
 
     <!-- Editorial Content -->
     <section class="w-full max-w-[44rem] md:max-w-[54rem] mx-auto px-md md:px-lg py-xl md:py-2xl flex-1 flex flex-col gap-lg md:gap-xl">
-      <div class="flex flex-col items-center text-center gap-sm py-xs md:py-sm">
+      <div style="--d:0ms" class="rise-in flex flex-col items-center text-center gap-sm py-xs md:py-sm">
         <h1 class="font-title text-[28px] md:text-[36px] leading-[1.2] tracking-tight font-semibold text-ink dark:text-dark-ink">พอร์ทัลสตูดิโอ U-NYX</h1>
         <p data-design-text-token="helper" class="font-helper text-helper md:text-body text-secondary-text dark:text-dark-muted-text max-w-[34rem]">เข้าถึงเครื่องมือ บันทึกการทำงาน และโปรเจกต์ทั้งหมดของทีมได้จากที่เดียว</p>
         <div class="w-12 md:w-16 h-0.5 bg-accent dark:bg-dark-accent mt-xs" aria-hidden="true"></div>
       </div>
 
       <!-- Pure Running Text Ticker -->
-      <div id="announcement-bar" role="region" aria-label="ประกาศล่าสุด" class="unyx-marquee-wrap w-full overflow-hidden py-2 border-y border-hairline dark:border-dark-hairline" style="-webkit-mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent); mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);">
+      <div id="announcement-bar" style="--d:120ms" class="rise-in" role="region" aria-label="ประกาศล่าสุด" class="unyx-marquee-wrap w-full overflow-hidden py-2 border-y border-hairline dark:border-dark-hairline" style="-webkit-mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent); mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);">
         <div class="unyx-marquee-track">
           <div class="flex items-center gap-md md:gap-lg pr-md md:pr-lg shrink-0 font-body text-helper md:text-body text-secondary-text dark:text-dark-muted-text whitespace-nowrap">
             <span>U-NYX Design System v2.4 พร้อมใช้งานแล้ว — รองรับโหมดมืดและหน้าโปรไฟล์ใหม่</span>
@@ -368,7 +372,7 @@
       <!-- Separated Cards Grid -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-md">
         <!-- Card 01 -->
-        <a href="#cs-simulator" class="group flex flex-col justify-between gap-3 md:gap-md p-md md:p-lg rounded-xl bg-paper dark:bg-dark-surface border border-hairline dark:border-dark-hairline transition-colors duration-state-change ease-state-change hover:border-accent dark:hover:border-dark-accent">
+        <a href="#cs-simulator" style="--d:220ms" class="rise-in group flex flex-col justify-between gap-3 md:gap-md p-md md:p-lg rounded-xl bg-paper dark:bg-dark-surface border border-hairline dark:border-dark-hairline transition-colors duration-state-change ease-state-change hover:border-accent dark:hover:border-dark-accent">
           <div class="flex items-center md:items-start justify-between gap-sm md:gap-md">
             <div class="flex items-center gap-sm">
               <div class="w-9 h-9 md:w-10 md:h-10 bg-surface dark:bg-dark-paper border border-hairline dark:border-dark-hairline rounded-lg flex items-center justify-center shrink-0 font-mono text-mono-sm font-medium text-ink dark:text-dark-ink">UX</div>
@@ -392,7 +396,7 @@
         </a>
 
         <!-- Card 02 -->
-        <a href="#tokens" class="group flex flex-col justify-between gap-3 md:gap-md p-md md:p-lg rounded-xl bg-paper dark:bg-dark-surface border border-hairline dark:border-dark-hairline transition-colors duration-state-change ease-state-change hover:border-accent dark:hover:border-dark-accent">
+        <a href="#tokens" style="--d:310ms" class="rise-in group flex flex-col justify-between gap-3 md:gap-md p-md md:p-lg rounded-xl bg-paper dark:bg-dark-surface border border-hairline dark:border-dark-hairline transition-colors duration-state-change ease-state-change hover:border-accent dark:hover:border-dark-accent">
           <div class="flex items-center md:items-start justify-between gap-sm md:gap-md">
             <div class="flex items-center gap-sm">
               <div class="w-9 h-9 md:w-10 md:h-10 bg-surface dark:bg-dark-paper border border-hairline dark:border-dark-hairline rounded-lg flex items-center justify-center shrink-0 font-mono text-mono-sm font-medium text-accent dark:text-dark-accent">DS</div>
@@ -416,7 +420,7 @@
         </a>
 
         <!-- Card 03 -->
-        <a href="#sandbox" class="group flex flex-col justify-between gap-3 md:gap-md p-md md:p-lg rounded-xl bg-paper dark:bg-dark-surface border border-hairline dark:border-dark-hairline transition-colors duration-state-change ease-state-change hover:border-accent dark:hover:border-dark-accent">
+        <a href="#sandbox" style="--d:400ms" class="rise-in group flex flex-col justify-between gap-3 md:gap-md p-md md:p-lg rounded-xl bg-paper dark:bg-dark-surface border border-hairline dark:border-dark-hairline transition-colors duration-state-change ease-state-change hover:border-accent dark:hover:border-dark-accent">
           <div class="flex items-center md:items-start justify-between gap-sm md:gap-md">
             <div class="flex items-center gap-sm">
               <div class="w-9 h-9 md:w-10 md:h-10 bg-surface dark:bg-dark-paper border border-hairline dark:border-dark-hairline rounded-lg flex items-center justify-center shrink-0 font-mono text-mono-sm font-medium text-ink dark:text-dark-ink">SB</div>
@@ -440,7 +444,7 @@
         </a>
 
         <!-- Card 04 -->
-        <a href="#builds" class="group flex flex-col justify-between gap-3 md:gap-md p-md md:p-lg rounded-xl bg-paper dark:bg-dark-surface border border-hairline dark:border-dark-hairline transition-colors duration-state-change ease-state-change hover:border-accent dark:hover:border-dark-accent">
+        <a href="#builds" style="--d:490ms" class="rise-in group flex flex-col justify-between gap-3 md:gap-md p-md md:p-lg rounded-xl bg-paper dark:bg-dark-surface border border-hairline dark:border-dark-hairline transition-colors duration-state-change ease-state-change hover:border-accent dark:hover:border-dark-accent">
           <div class="flex items-center md:items-start justify-between gap-sm md:gap-md">
             <div class="flex items-center gap-sm">
               <div class="w-9 h-9 md:w-10 md:h-10 bg-surface dark:bg-dark-paper border border-hairline dark:border-dark-hairline rounded-lg flex items-center justify-center shrink-0 font-mono text-mono-sm font-medium text-ink dark:text-dark-ink">CI</div>
